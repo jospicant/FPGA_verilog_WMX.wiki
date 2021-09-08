@@ -19,8 +19,8 @@
   Icepack, icebox, iceprog, icetime, chip databases
 
   ### Icepack / IceUnpack  
- Icepack   ***.asc --> *.bin**  
- IceUnpack ***.bin --> *.asc**  
+ `Icepack   *.asc --> *.bin    
+   IceUnpack *.bin --> *.asc`  
 
 
  
