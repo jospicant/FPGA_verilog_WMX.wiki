@@ -15,5 +15,12 @@
   Gtkwave          -->  Visualizador de señales  
   Arachne-pnr      -->  Place and route
 
+  ## Herramientas IceStorm
+  Icepack, icebox, iceprog, icetime, chip databases
+
+  ### Icepack / IceUnpack  
+ Icepack   ***.asc --> *.bin**  
+ IceUnpack ***.bin --> *.asc**  
+
 
  
