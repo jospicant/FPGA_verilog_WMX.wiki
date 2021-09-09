@@ -1,6 +1,6 @@
 ## Flujo IceStorm
 
-* Podemos ver el siguiente flujo para llegar **desde un fichero en verilog /*.v** a la grabación en la FPGA:
+* Podemos ver el siguiente flujo para llegar **desde un fichero en verilog** ***.v** a la grabación en la FPGA:
 
 1. Partimos del fichero ***.v ( verilog)** y mediante un **script de Síntesis** con **Yosys**  **(yosys -p "synth_ice40 _blif rot.blif" rot.v )** se genera un fichero ***.BLIF** 
 2. Usando el fichero ***.pcf  Physical constrains** y **Script de Place and Route**  mediante **Aranche-pnr** **(aranche-pnr -d 1k rot.pcf rot.blif -o rpt-asc) se genera un fichero de texto  ***.asc de IceStorm**.
