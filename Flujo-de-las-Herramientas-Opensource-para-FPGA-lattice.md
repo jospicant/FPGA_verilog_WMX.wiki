@@ -38,6 +38,18 @@
  ### IcePLL
  Herramienta para calcular los parámetros de configuración del PLL del Ice40
 
+ ### IceBRAM
+ Programa para intercambiar el contenido de las BRAM en un fichero IceStorm *.asc
+
+ **BRAM ---> *.asc**
+ 
+ Por ejemplo para cambiar el firmware en un SoC sin ejecutar la síntesis y el Place & route de nuevo.
+
+ ### ChipDB
+ IceStorm construye e instala 2 ficheros.  
+ **chipdb-1k.txt**  
+ **chipdb-8k.txt**  
+ estos contienen información para **arachne-pnr** para poder diseñar y crear un fichero  ***.asc** sobre el cual generar el ***.bin** 
 
  
 
