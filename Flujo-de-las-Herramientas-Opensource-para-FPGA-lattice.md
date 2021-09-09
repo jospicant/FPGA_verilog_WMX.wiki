@@ -21,6 +21,25 @@
   ### Icepack / IceUnpack  
  `Icepack   *.asc --> *.bin    
    IceUnpack *.bin --> *.asc`  
+ 
+ ### IceTime 
+ Herramienta para el análisis temporal.  
+ *.asc ---> netlist temporal ---> usado con analizadores temporales externos ---> se crean reportes temporales.
+
+ ### IceBox
+ Librería pyhthon  +  ciertas herramientas trabajando con  *.asc  y acceso a BD de dispositivos
+
+ ### Iceprog
+ Driver para FTDI
+
+ ### IceMulti
+ Herramienta para empaquetar múltiples bitStream ---> en una imagen ice40 multiboot
+
+ ### IcePLL
+ Herramienta para calcular los parámetros de configuración del PLL del Ice40
+
+
+ 
 
 
  
