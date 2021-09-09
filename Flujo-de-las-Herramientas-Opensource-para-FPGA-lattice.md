@@ -1,4 +1,4 @@
-# Herramientas usadas para el proyecto de FPGAs libres
+## Flujo IceStorm
 
 * Podemos ver el siguiente flujo para llegar desde un fichero en verilog *.v a la grabación en la FPGA:
 
