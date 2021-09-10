@@ -35,7 +35,7 @@ Presentamos una serie de links donde mostramos diversos recursos para poder exam
   [ ** Icestudio wiki ** ]    https://github.com/jospicant/IceStudio/wiki/Verilog  
   [ ** IceStudio ALL **  ]    https://github.com/jospicant/IceStudio/tree/master/Ice40  
   [ ** PulseIn **        ]    https://github.com/jospicant/FPGA_PulseIn/wiki  
-  [ ** Máquinas de Estado** ] https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/wiki  
+  [ ** Máquinas de Estado ** ] https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/wiki  
   
 # BIBLIOGRAFÍA
 
