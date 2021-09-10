@@ -1,6 +1,6 @@
 ### Presentamos un Resumen de links donde mostramos diversos recursos para poder examinar:
 
- [ ** FPGAwars **]                           http://fpgawars.github.io/  
+ [ **FPGAwars**]                           http://fpgawars.github.io/  
  [ ** Comunidad FPGAWars **]                 https://groups.google.com/g/fpga-wars-explorando-el-lado-libre  
  [ ** Telegram FPGA ** ]                     https://t.me/FPGAwars  
  [ ** Telegram Colotligth ** ]               https://t.me/colorlight_FPGA  
