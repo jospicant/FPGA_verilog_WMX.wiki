@@ -45,7 +45,7 @@
 
  Estos mismos enlaces los mostramos en una caja de información de IceStudio mostrando así la capàcidad de las cajas de información de Icestudio para introducir sintaxis ** MarkDown ** facilitando la posibilidad de crear enlaces, imágenes, etc dentro de un ejemplo de IceStudio.  
  
- [**Introduccion.ice**](./03_Curso/00_Introduccion/00_Introduccion.ice)  
+ [**Introduccion.ice**](https://github.com/jospicant/FPGA_verilog_WMX/tree/main/01_Curso/00_Introduccion)  
  
 
 
