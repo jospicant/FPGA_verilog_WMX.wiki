@@ -1,3 +1,46 @@
 Presentamos una serie de links donde mostramos diversos recursos para poder examinar:
 
+# INTRODUCCIÓN
 
+ [ ** ¿Quién Soy? ** ]                       https://github.com/jospicant  
+ [ ** ¿Cómo llego aquí? ** ]                 https://sites.google.com/site/anilandro/Home  
+ [ ** FPGAwars **]                           http://fpgawars.github.io/  
+ [ ** Comunidad FPGAWars **]                 https://groups.google.com/g/fpga-wars-explorando-el-lado-libre  
+ [ ** Telegram FPGA ** ]                     https://t.me/FPGAwars  
+ [ ** Telegram Colotligth ** ]               https://t.me/colorlight_FPGA  
+ [ ** VERSIONES ICESTUDIO **]                https://github.com/FPGAwars/icestudio/releases/  
+ [ ** Colecciones **]                        https://github.com/FPGAwars/iceK/wiki#normal-use-standard-installation    
+ [ ** Obijuan_Electronica Digital **]        https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki  
+ [ ** Obijuan verilog ** ]                   https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki  
+ [ ** Cuadernos Técnicos ** ]                https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki                      
+ [ ** WEB Serial ** ]                        https://github.com/Obijuan/FPGA-WEB-Serial/wiki  
+ [ ** Github Culturilla ** ]                 http://www.iearobotics.com/wiki/index.php?title=Tutorial:_Github_y_Freecad           
+ [ ** Colección JEDI ** ]                    https://github.com/Obijuan/Academia-Jedi-Hw                                        
+ [ ** PCBPrints **]                          https://github.com/PCBPrints/PCbPrints                                            
+ [ ** Enlaces interesantes Temporada 1 **]   https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/V%C3%ADdeo-31:-Despedida-de-la-temporada-I     
+ [ ** iconos SVG **]                         https://github.com/FPGAwars/icestudio-block-icons/wiki       
+ [ ** icecristal **]                         https://github.com/Obijuan/icecrystal                                               
+ [ ** Keyboard ** ]                          https://github.com/Obijuan/FPGA-keyboard/wiki                                         
+ [ ** PS2 Keyboarad **]                      https://github.com/Obijuan/PS2-KeyBoard-FPGA/wiki                                     
+ [ ** MonsterLED ** ]                        https://github.com/Obijuan/MonsterLED/wiki                   
+ [ ** Collecciones Icestudio ** ]               https://github.com/FPGAwars/icestudio-collections                            
+ [ ** Collección genérica ** ]               https://github.com/FPGAwars/collection-generic      
+ [ ** simulación ** ]                        http://digitaljs.tilk.eu/   
+
+
+# JOSPICANT
+
+ 
+  [ ** Este CURSO **]         https://github.com/jospicant/FPGA_verilog_WMX    
+  [ ** Icestudio wiki ** ]    https://github.com/jospicant/IceStudio/wiki/Verilog  
+  [ ** IceStudio ALL **  ]    https://github.com/jospicant/IceStudio/tree/master/Ice40  
+  [ ** PulseIn **        ]    https://github.com/jospicant/FPGA_PulseIn/wiki  
+  [ ** Máquinas de Estado** ] https://github.com/jospicant/FSM_ASMD_Verilog_Icestudio/wiki  
+  
+# BIBLIOGRAFÍA
+
+  [ ** Nptel Universidades Índias ** ] https://nptel.ac.in/courses/106/105/106105165/  
+  [ ** Digital LOGIC RTL & Verilog  Interview Questions ** ]  http://www.verilogcode.com/  
+  [ ** Verilog By Example  Blaine C.Readler ** ] https://www.amazon.es/dp/0983497303?tag=amz-mkt-chr-es-21&ascsubtag=1ba00-01000-org00-win10-other-nomod-es000-pcomp-feature-pcomp-feature-pcomp-wm-11&ref=aa_pcomp_xcta1_xim1  
+  [ ** Advanced Digital Design with the verilog HDL **]  https://www.amazon.es/Advanced-Digital-Design-Verilog-Hdl/dp/933258446X  
+  
