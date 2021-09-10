@@ -39,4 +39,11 @@
   [ ** Digital LOGIC RTL & Verilog  Interview Questions ** ]  http://www.verilogcode.com/  
   [ ** Verilog By Example  Blaine C.Readler ** ] https://www.amazon.es/dp/0983497303?tag=amz-mkt-chr-es-21&ascsubtag=1ba00-01000-org00-win10-other-nomod-es000-pcomp-feature-pcomp-feature-pcomp-wm-11&ref=aa_pcomp_xcta1_xim1  
   [ ** Advanced Digital Design with the verilog HDL **]  https://www.amazon.es/Advanced-Digital-Design-Verilog-Hdl/dp/933258446X  
+
+## Introducción desde fichero de IceStudio  
+
+ Estos mismos enlaces los mostramos en una caja de información de IceStudio mostrando así la capàcidad de las cajas de información de Icestudio para introducir sintaxis ** MarkDown ** facilitando la posibilidad de crear enlaces, imágenes, etc dentro de un ejemplo de IceStudio.
+
+
+
   
