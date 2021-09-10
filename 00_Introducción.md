@@ -1,9 +1,5 @@
-Presentamos una serie de links donde mostramos diversos recursos para poder examinar:
+### Presentamos un Resumen de links donde mostramos diversos recursos para poder examinar:
 
-# INTRODUCCIÓN
-
- [ ** ¿Quién Soy? ** ]                       https://github.com/jospicant  
- [ ** ¿Cómo llego aquí? ** ]                 https://sites.google.com/site/anilandro/Home  
  [ ** FPGAwars **]                           http://fpgawars.github.io/  
  [ ** Comunidad FPGAWars **]                 https://groups.google.com/g/fpga-wars-explorando-el-lado-libre  
  [ ** Telegram FPGA ** ]                     https://t.me/FPGAwars  
@@ -25,7 +21,7 @@ Presentamos una serie de links donde mostramos diversos recursos para poder exam
  [ ** MonsterLED ** ]                        https://github.com/Obijuan/MonsterLED/wiki                   
  [ ** Collecciones Icestudio ** ]               https://github.com/FPGAwars/icestudio-collections                            
  [ ** Collección genérica ** ]               https://github.com/FPGAwars/collection-generic      
- [ ** simulación ** ]                        http://digitaljs.tilk.eu/   
+ [ ** Simulación ** ]                        http://digitaljs.tilk.eu/   
 
 
 # JOSPICANT
