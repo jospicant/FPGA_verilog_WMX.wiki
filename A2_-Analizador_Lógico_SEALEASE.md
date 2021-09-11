@@ -9,7 +9,7 @@ Tenemos la explicación magnífica hecha por **Obijuan** en uno de sus **videobl
 
 [**Descargas PulseView**](https://sigrok.org/wiki/Downloads)  
 [**Manual PulseView**](https://sigrok.org/doc/pulseview/unstable/manual.html)  
-[**Hardware Soportado**](https://sigrok.org/wiki/Supported_hardware)
+[**Hardware Soportado**](https://sigrok.org/wiki/Supported_hardware)  
 [**Alexpress**](https://es.aliexpress.com/af/saleae-logic-analyzer.html?d=y&origin=n&SearchText=saleae+logic+analyzer&catId=0&initiative_id=AS_20210911033736)  
 [**Amazon**](https://www.amazon.es/AZDelivery-Logic-Analyzer-compatible-versi%C3%B3n/dp/B01MUFRHQ2/ref=sr_1_5?__mk_es_ES=%C3%85M%C3%85%C5%BD%C3%95%C3%91&crid=22YP99PVPP7VT&dchild=1&keywords=saleae+logic+analyzer&qid=1631360381&sprefix=Salease%2Caps%2C178&sr=8-5)  
 
