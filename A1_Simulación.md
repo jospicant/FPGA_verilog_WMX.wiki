@@ -1,11 +1,14 @@
 Podemos realizar una simulación rápida de **módulos realizados en verilog** desde la página de **digitaljs.tilk.eu*
 
-[**Ir a Digitaljs**](http://digitaljs.tilk.eu/)
-
 Podemos probar cargando un pequeño ejemplo de un **módulo AND**, se puede escribir el código o cargar el fichero *.v  
 ~~~
 module myAND ( input x, input y, output z);
  assign z= x & y;
  endmodule
 ~~~
+
+Podemos copiar este código e ir a **Digitaljs** donde adjuntamos el código, sintetizamos con Yosys y veremos que nos crea una puerta AND q podemos simular pinchando con el ratón sobre las entradas de la **AND** para poner un **0** o **1** lógico.
+
+[**Ir a Digitaljs**](http://digitaljs.tilk.eu/)
+
 
