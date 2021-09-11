@@ -7,6 +7,6 @@ Tenemos la explicación magnífica hecha por **Obijuan** en uno de sus **videobl
 
 ## Enlaces
 
-[**Descargas PulseView**](https://sigrok.org/wiki/Downloads)
-[**Manual PulseView**](https://sigrok.org/doc/pulseview/unstable/manual.html)
+[**Descargas PulseView**](https://sigrok.org/wiki/Downloads)  
+[**Manual PulseView**](https://sigrok.org/doc/pulseview/unstable/manual.html)  
 
