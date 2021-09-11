@@ -3,7 +3,7 @@ A la hora de trabajar con FPGAs es conveniente tener un analizador lógico y se 
 
 ## Sealase 8 canales  
 
-![Analizador 8ch 24MHz](./imagenes/A3_Sealase/01.png)
+![Analizador 8ch 24MHz](./01_imagenes/A3_Sealase/01.png)
 
 
 Tenemos la explicación magnífica hecha por **Obijuan** en uno de sus **videoblogs** donde acudiremos para aprender su manejo.
