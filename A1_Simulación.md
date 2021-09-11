@@ -12,3 +12,4 @@ Podemos copiar este código e ir a **Digitaljs** crear un fichero *.v, adjuntar 
 [**Ir a Digitaljs**](http://digitaljs.tilk.eu/)
 
 
+![Digitaljs](./01_imagenes/A1_simulacion/01.png)
