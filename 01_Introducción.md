@@ -2,7 +2,7 @@
 
  [ **FPGAwars**]                           http://fpgawars.github.io/  
  [ **Comunidad FPGAWars**]                 (https://groups.google.com/g/fpga-wars-explorando-el-lado-libre)  
- [ ** Telegram FPGA ** ]                     https://t.me/FPGAwars  
+ [ **Telegram FPGA** ]                     https://t.me/FPGAwars  
  [ **Telegram Colotligth** ]               https://t.me/colorlight_FPGA  
  [ **VERSIONES ICESTUDIO**]                https://github.com/FPGAwars/icestudio/releases/  
  [ **Colecciones**]                        https://github.com/FPGAwars/iceK/wiki#normal-use-standard-installation    
