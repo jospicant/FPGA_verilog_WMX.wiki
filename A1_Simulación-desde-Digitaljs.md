@@ -11,5 +11,15 @@ Podemos copiar este código e ir a **Digitaljs** crear un fichero *.v, adjuntar 
 
 [**Ir a Digitaljs**](http://digitaljs.tilk.eu/)
 
+*** 
 
-![Digitaljs](./01_imagenes/A1_simulacion/01.png)
+ ## Página principal:  
+
+
+![**Digitaljs Home**](./01_imagenes/A1_simulacion/01.png)  
+
+
+## Ejemplo módulo AND cargado:  
+
+
+![**Digitaljs Ejemplo**](./01_imagenes/A1_simulacion/02.png)  
