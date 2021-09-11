@@ -7,7 +7,7 @@ module myAND ( input x, input y, output z);
  endmodule
 ~~~
 
-Podemos copiar este código e ir a **Digitaljs** donde adjuntamos el código, sintetizamos con Yosys y veremos que nos crea una puerta AND q podemos simular pinchando con el ratón sobre las entradas de la **AND** para poner un **0** o **1** lógico.
+Podemos copiar este código e ir a **Digitaljs** crear un fichero *.v, adjuntar el código, sintetizar con Yosys y veremos que nos crea una puerta AND q podemos simular pinchando con el ratón sobre las entradas de la **AND** para poner un **0** o **1** lógico. Se puede cargar el fichero *.v directamente desde **cargar fichero**.
 
 [**Ir a Digitaljs**](http://digitaljs.tilk.eu/)
 
