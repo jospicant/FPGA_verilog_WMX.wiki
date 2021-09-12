@@ -1,0 +1,8 @@
+
+## Modelado Hardware usando Verilog
+
+Vamos a intentar explicar el modelado hardware basándonos de inicio en el curso realizado por la universidad India
+
+[**Modelado Hardware Usando Verilog. IIT Kharagpur**](https://nptel.ac.in/courses/106/105/106105165/)
+
+Seguiremos la siguiente [**Guía PDF**](./ )
