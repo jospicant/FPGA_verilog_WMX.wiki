@@ -6,3 +6,6 @@ Vamos a intentar explicar el modelado hardware basándonos de inicio en el curso
 [**Modelado Hardware Usando Verilog. IIT Kharagpur**](https://nptel.ac.in/courses/106/105/106105165/)
 
 Seguiremos la siguiente [**Guía PDF**](./00_Documentos/Nptel-Curso.pdf)
+
+Trataremos esquematizar dicha información y usar **IceStudio** para asimilar los conceptos de una forma lo más práctica posible.
+
