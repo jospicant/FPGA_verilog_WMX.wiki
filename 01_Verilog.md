@@ -9,3 +9,5 @@ Seguiremos la siguiente [**Guía PDF**](./00_Documentos/Nptel-Curso.pdf)
 
 Trataremos esquematizar dicha información y usar **IceStudio** para asimilar los conceptos de una forma lo más práctica posible.
 
+## lectura_1. Introducción
+
