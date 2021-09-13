@@ -6,6 +6,11 @@
 
 ![**Lec06_03**](./01_imagenes/02_Verilog/lec06_01.png) 
 
+En IceStudio la creación del modulo viene implícito al crear un caja de código (**Basic-->Code**)
+**caja de código = module ... endmodule **
+
+![**Lec06_03**](./01_imagenes/02_Verilog/lec06_01A.png) 
+
 
 ![**Lec06_03**](./01_imagenes/02_Verilog/lec06_03.png)  
 ![**Lec06_04**](./01_imagenes/02_Verilog/lec06_04.png)  
