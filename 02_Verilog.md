@@ -67,6 +67,10 @@ endmodule
 ~~~ 
 En este módulo se podría producir un corto en la salida **f** ya que puede concurrir un **1** con un **0** a la vez.
 
+Desde el simulador de la página de **Digitaljs** al intentar sintetizarlo, nos provoca un error diciendo que hay **coincidencia de múltiples fuentes en la salida** f.
+
+![*error*](./01_imagenes/02_Verilog/01_corto_en_Digitaljs.png)
+
 
 
 ![**Lec06_12**](./01_imagenes/02_Verilog/lec06_12.png)  
