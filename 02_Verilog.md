@@ -53,7 +53,6 @@ Podemos ver el uso de **supply0-1** para crear una constante lógica **0/1**
 
 ![*supply0_1**](./01_imagenes/02_Verilog/00_supply0_1.png)
 
-
 Vamos a ver dos módulos, uno usando **wire** y otro **wand** para ver la diferencia:
 
 ~~~
@@ -66,6 +65,9 @@ module uso_wire(A,B,C,D);
  assign f=C | D;
 endmodule
 ~~~ 
+En este módulo se podría producir un corto en la salida **f** ya que puede concurrir un **1** con un **0** a la vez.
+
+
 
 ![**Lec06_12**](./01_imagenes/02_Verilog/lec06_12.png)  
 ![**Lec06_13**](./01_imagenes/02_Verilog/lec06_13.png)  
