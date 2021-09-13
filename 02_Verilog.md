@@ -27,8 +27,6 @@ En IceStudio la creación del modulo viene implícito al crear un caja de códig
  * Un módulo verilog puede contener todas las asignaciones **assign** que se necesiten y **suelen ponerse al inicio, después de la declaración de los puertos**.
  * la declaración **assign** modela un **CIRCUITO COMNINACIONAL**
 
-
-![**Lec06_06**](./01_imagenes/02_Verilog/lec06_06.png)  
 ![**Lec06_07**](./01_imagenes/02_Verilog/lec06_07.png) 
 ![**Lec06_08**](./01_imagenes/02_Verilog/lec06_08.png)  
 ![**Lec06_09**](./01_imagenes/02_Verilog/lec06_09.png)  
