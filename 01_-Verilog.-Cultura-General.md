@@ -57,5 +57,24 @@ Trataremos esquematizar dicha información y usar **IceStudio** para asimilar lo
 ![**Lec03_14**](./01_imagenes/01_Verilog/lec03_14.png) 
 ![**Lec03_15**](./01_imagenes/01_Verilog/lec03_15.png)  
 
-## Lectura_4. 
+## Lectura_4. Estilos de Diseño  
+
+![**Lec04_01**](./01_imagenes/01_Verilog/lec04_01.png)  
+![**Lec04_02**](./01_imagenes/01_Verilog/lec04_02.png)  
+![**Lec04_03**](./01_imagenes/01_Verilog/lec04_03.png)  
+![**Lec04_04**](./01_imagenes/01_Verilog/lec04_04.png)  
+![**Lec04_05**](./01_imagenes/01_Verilog/lec04_05.png)  
+![**Lec04_06**](./01_imagenes/01_Verilog/lec04_06.png)  
+![**Lec04_07**](./01_imagenes/01_Verilog/lec04_07.png) 
+![**Lec04_08**](./01_imagenes/01_Verilog/lec04_08.png)  
+![**Lec04_09**](./01_imagenes/01_Verilog/lec04_09.png)  
+![**Lec04_10**](./01_imagenes/01_Verilog/lec04_10.png)  
+![**Lec04_11**](./01_imagenes/01_Verilog/lec04_11.png)  
+![**Lec04_12**](./01_imagenes/01_Verilog/lec04_12.png)  
+![**Lec04_13**](./01_imagenes/01_Verilog/lec04_13.png)  
+![**Lec04_14**](./01_imagenes/01_Verilog/lec04_14.png) 
+![**Lec04_15**](./01_imagenes/01_Verilog/lec04_15.png)  
+
+
+
 
