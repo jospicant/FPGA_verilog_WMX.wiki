@@ -4,6 +4,9 @@
 * En un módulo no se puede definir otros módulos pero desde un módulo si se pueden instanciar a otros módulos (el equivalente a crear un objeto en programación orientada a objetos con la diferencia que aquí el objeto que se crea es hardware)
 * la **instanciación** permite crear jerarquías, habrá como un módulo superior (**top**) de donde pueden haber otros módulos de los cuales cuelgan a su vez otros módulos, todos ellos conectados crean un sistema hardware completo.
 
+![**Lec06_03**](./01_imagenes/02_Verilog/lec06_01.png) 
+
+
 ![**Lec06_03**](./01_imagenes/02_Verilog/lec06_03.png)  
 ![**Lec06_04**](./01_imagenes/02_Verilog/lec06_04.png)  
 ![**Lec06_05**](./01_imagenes/02_Verilog/lec06_05.png)  
