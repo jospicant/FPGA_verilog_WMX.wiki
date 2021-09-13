@@ -1,7 +1,7 @@
 
 Una forma de **crear un módulo en IceStudio** es añadir un **fichero *.v** con el código verilog completo mediante la **directica INCLUDE**.
 
-Si por ejemplo queremos crear un módulo formado con el siguiente esquemático:
+Si por ejemplo queremos crear un módulo formado con el siguiente esquemático de puertas lógicas con 3 entradas A,B,C y dos salidas D,E:
 
 ![**Puertas Digitales**](./01_imagenes/A5_include/01.png)
 
