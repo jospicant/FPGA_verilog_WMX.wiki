@@ -19,7 +19,7 @@ module puertas(A,B,C,D,E);
 endmodule
 ~~~
 
-Ahora desde **IceStudio**  creamos un módulo instanciando al módulo creado desde un fichero verilog, **la instancia usa el nombre del módulo de verilog** ( no confundir con el nombre del fichero puertas.v ), lo haríamos como vemos en la figura ( las casillas de las entradas-salidas se les desmarca que son pines de fpga, siendo así entradas-salidas genéricas para definir un módulo).
+Ahora desde **IceStudio**  creamos un módulo instanciando al módulo creado desde un fichero verilog, **la instancia usa el nombre del módulo de verilog** ( no confundir con el nombre del fichero puertas.v ), lo haríamos como vemos en la figura ( **las casillas de las entradas-salidas se les desmarca que son pines de fpga**, siendo así entradas-salidas genéricas para definir un módulo).
 
 ![**Entrada-salida no FPGA**](./01_imagenes/A5_include/01a.png)
 
