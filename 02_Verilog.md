@@ -75,6 +75,20 @@ Sin embargo si usamos dicho módulo en **IceStudio**  y **forzamos el corto** co
 
 ![**Icestudio evita corto**](./01_imagenes/02_Verilog/01_corto_sin_wand.png)
 
+Si creamos el mismo módulo pero ahora definimos la **salida** f del tipo **wand**:  
+
+~~~
+module uso_wire(A,B,C,D);
+ input A,B,C,D;
+ output f;
+ wand f;             //salida f definida como wand
+
+ assign f=A & B;
+ assign f=C | D;
+endmodule
+~~~ 
+
+
 
 ![**Lec06_12**](./01_imagenes/02_Verilog/lec06_12.png)  
 ![**Lec06_13**](./01_imagenes/02_Verilog/lec06_13.png)  
