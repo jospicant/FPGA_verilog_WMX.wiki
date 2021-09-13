@@ -1,7 +1,17 @@
-## Lectura_6. 
+## Lectura_6. Características del lenguaje Verilog (I)
 
-![**Lec06_01**](./01_imagenes/02_Verilog/lec06_01.png)  
-![**Lec06_02**](./01_imagenes/02_Verilog/lec06_02.png)  
+* Un **módulo en verilog** viene definido entre las palabras claves **module ...endmodule**, se definirá un **nombre de módulo**, una **lista de entradas-salidas** como mínimo.  
+* En un módulo no se puede definir otros módulos pero desde un módulo si se pueden instanciar a otros módulos (el equivalente a crear un objeto en programación orientada a objetos con la diferencia que aquí el objeto que se crea es hardware)
+* la **instanciación** permite crear jerarquías, habrá como un módulo superior (**top**) de donde pueden haber otros módulos de los cuales cuelgan a su vez otros módulos, todos ellos conectados crean un sistema hardware completo.
+
+![**Lec06_03**](./01_imagenes/02_Verilog/lec06_01.png) 
+
+En IceStudio la creación del modulo viene implícito al crear un caja de código (**Basic-->Code**)
+**caja de código = module ... endmodule **
+
+![**Lec06_03**](./01_imagenes/02_Verilog/lec06_01A.png) 
+
+
 ![**Lec06_03**](./01_imagenes/02_Verilog/lec06_03.png)  
 ![**Lec06_04**](./01_imagenes/02_Verilog/lec06_04.png)  
 ![**Lec06_05**](./01_imagenes/02_Verilog/lec06_05.png)  
