@@ -56,7 +56,7 @@ Podemos ver el uso de **supply0-1** para crear una constante lógica **0/1**
 Vamos a ver dos módulos, uno usando **wire** y otro **wand** para ver la diferencia:
 
 ~~~
-module uso_wire(A,B,C,D);
+module uso_wire(A,B,C,D,f);
  input A,B,C,D;
  output f;
  wire f;
@@ -78,7 +78,7 @@ Sin embargo si usamos dicho módulo en **IceStudio**  y **forzamos el corto** co
 Si creamos el mismo módulo pero ahora definimos la **salida** f del tipo **wand**:  
 
 ~~~
-module uso_wire(A,B,C,D);
+module uso_wire(A,B,C,D,f);
  input A,B,C,D;
  output f;
  wand f;             //salida f definida como wand
