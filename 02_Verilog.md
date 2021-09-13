@@ -39,7 +39,16 @@ Básicamente tenemos dos tipos de datos:
 * Representa conexiones entre elementos hardware
 * Transmiten las señales de forma continua.
 * Por defecto son de ** 1-bit** salvo que se definan vectores como **wire a[3:0]; ** donde tendríamos 4 hilos definidos a[3]..a[0].
-* Por defecto una **net** está en estado de alta impedancia **z**
+* Por defecto una **net** está en estado de alta impedancia **z** (o triestado)
+
+ Verilog soporta en la síntesis los tipos:
+
+ **wire, wor, wand, tri, supply0, supply1...**
+
+ * **wor** y **wand** son un caso especial de conexión donde se inserta una puerta OR/AND en la conexión. 
+ * **supply0** y **supply1** modela las conexiones de alimentación 
+ * Lo más común es el uso de **wire**.
+
    
 ![**Lec06_11**](./01_imagenes/02_Verilog/lec06_11.png)  
 ![**Lec06_12**](./01_imagenes/02_Verilog/lec06_12.png)  
