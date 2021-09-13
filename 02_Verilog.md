@@ -11,16 +11,57 @@ En IceStudio la creación del modulo viene implícito al crear un caja de códig
 
 ![**Lec06_03**](./01_imagenes/02_Verilog/lec06_01A.png) 
 
+* Una simple puerta **AND** la podemos ver definida en IceStudio con  un bloque verilog como:
 
-![**Lec06_03**](./01_imagenes/02_Verilog/lec06_03.png)  
-![**Lec06_04**](./01_imagenes/02_Verilog/lec06_04.png)  
-![**Lec06_05**](./01_imagenes/02_Verilog/lec06_05.png)  
-![**Lec06_06**](./01_imagenes/02_Verilog/lec06_06.png)  
+![**Lec06_04**](./01_imagenes/02_Verilog/lec06_04A.png) 
+
+* La declaración **assign** representa una **asignación continua**  y sigue la estructura:
+~~~
+  assign  variable = expresión;   --> CIRCUITO COMBINACIONAL
+          ( LHS     =   RHS )
+~~~
+ La asignación continua significa que en cuanto cambie alguna variable de la expresión (RHS) la asignación a la variable (LHS ) cambia de inmediato.
+
+ * **LHS** debe ser del **tipo Net** típicamente del tipo **wire** que sería igual a un cable.
+ * **RHS** puede ser del **tipo Reg** o del **tipo Net**
+ * Un módulo verilog puede contener todas las asignaciones **assign** que se necesiten y **suelen ponerse al inicio, después de la declaración de los puertos**.
+ * la declaración **assign** modela un **CIRCUITO COMBINACIONAL**
+
 ![**Lec06_07**](./01_imagenes/02_Verilog/lec06_07.png) 
-![**Lec06_08**](./01_imagenes/02_Verilog/lec06_08.png)  
-![**Lec06_09**](./01_imagenes/02_Verilog/lec06_09.png)  
-![**Lec06_10**](./01_imagenes/02_Verilog/lec06_10.png)  
-![**Lec06_11**](./01_imagenes/02_Verilog/lec06_11.png)  
+
+### Tipos de datos.
+Básicamente tenemos dos tipos de datos:  
+* **Net** ;  donde normalmente es del tipo **wire** que equivale a un cable eléctrico, una pista... y se usa para realizar las conexiones en las asignaciones, instancias de módulos.
+* **Registro** ; Estas retienen el valor último valor asignado a él, normalmente son elementos de almacenamiento pero a veces también se sintetizan como circuitos combinacionales.
+
+### Tipo NET.
+
+* Representa conexiones entre elementos hardware
+* Transmiten las señales de forma continua.
+* Por defecto son de ** 1-bit** salvo que se definan vectores como **wire a[3:0]; ** donde tendríamos 4 hilos definidos a[3]..a[0].
+* Por defecto una **net** está en estado de alta impedancia **z** (o triestado)
+
+ Verilog soporta en la síntesis los tipos:
+
+ **wire, wor, wand, tri, supply0, supply1...**
+
+ * **wor** y **wand** son un caso especial de conexión donde se inserta una puerta OR/AND en la conexión. 
+ * **supply0** y **supply1** modela las conexiones de alimentación 
+ * Lo más común es el uso de **wire**.
+
+Vamos a ver dos módulos, uno usando **wire** y otro **wand** para ver la diferencia:
+
+~~~
+module uso_wire(A,B,C,D);
+ input A,B,C,D;
+ output f;
+ wire f;
+
+ assign f=A & B;
+ assign f=C | D;
+endmodule
+~~~ 
+
 ![**Lec06_12**](./01_imagenes/02_Verilog/lec06_12.png)  
 ![**Lec06_13**](./01_imagenes/02_Verilog/lec06_13.png)  
 ![**Lec06_14**](./01_imagenes/02_Verilog/lec06_14.png) 
