@@ -14,9 +14,7 @@ En IceStudio la creación del modulo viene implícito al crear un caja de códig
 * Una simple puerta **AND** la podemos ver definida en IceStudio con  un bloque verilog como:
 
 ![**Lec06_04**](./01_imagenes/02_Verilog/lec06_04A.png) 
-  
-![**Lec06_04**](./01_imagenes/02_Verilog/lec06_04.png)  
-![**Lec06_05**](./01_imagenes/02_Verilog/lec06_05.png)  
+
 ![**Lec06_06**](./01_imagenes/02_Verilog/lec06_06.png)  
 ![**Lec06_07**](./01_imagenes/02_Verilog/lec06_07.png) 
 ![**Lec06_08**](./01_imagenes/02_Verilog/lec06_08.png)  
