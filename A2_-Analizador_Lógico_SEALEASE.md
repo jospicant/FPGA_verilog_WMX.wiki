@@ -12,7 +12,7 @@ Tenemos la explicación magnífica hecha por **Obijuan** en uno de sus **videobl
 
 Aquí se pueden descargar los **bloques IceStudio** más importantes para el uso de la colección **Icerok**:  
 
-[**Bloques Icerok**](./A2_Analizador_Icerok/A2_Analizador_icerok.zip)    
+[**Bloques Icerok**](./A2_Analizador_Icerok/A2_Analizador_Icerok.zip)    
 
 ## Enlaces
 
