@@ -88,6 +88,9 @@ module uso_wire(A,B,C,D,f);
 endmodule
 ~~~ 
 
+Para el caso de **IceStudio** el resultado es el mismo que el anterior ejemplo con la salida f definida con wire, parece que es sintetizador **Yosys** resuelve estos casos como si **f** fueran una **wor** y predomina el **1** ante una coincidencia de **1** y **0** lógico en la misma salida.
+
+![**wand**](./01_imagenes/02_Verilog/01_corto_con_wand.png)
 
 
 ![**Lec06_12**](./01_imagenes/02_Verilog/lec06_12.png)  
