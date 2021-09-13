@@ -19,9 +19,11 @@ module puertas(A,B,C,D,E);
 endmodule
 ~~~
 
-Ahora desde **IceStudio**  creamos un módulo instanciando al módulo creado desde un fichero verilog, **la instancia usa el nombre del módulo de verilog** ( no confundir con el nombre del fichero puertas.v ), lo haríamos como vemos en la figura ( las casillas de las entradas-salidas se les desmarca que son pines de fpga, siendo así entradas-salidas genéricas para definir un módulo), desde **proyecto-->información** podremos dar nombre e incluso una imagen **svg** al bloque creado.  
+Ahora desde **IceStudio**  creamos un módulo instanciando al módulo creado desde un fichero verilog, **la instancia usa el nombre del módulo de verilog** ( no confundir con el nombre del fichero puertas.v ), lo haríamos como vemos en la figura ( las casillas de las entradas-salidas se les desmarca que son pines de fpga, siendo así entradas-salidas genéricas para definir un módulo).
 
 ![**bloque puertas**](./01_imagenes/A5_include/02.png)
+
+Desde **proyecto-->información** podremos dar nombre e incluso una imagen **svg** al bloque creado.  
 
 ![**información del bloque**](./01_imagenes/A5_include/03.png)
 
@@ -30,6 +32,16 @@ Una vez creado el bloque usando la directiva //@include *.v instanciando el mód
 Una vez introducido el bloque podemos mapearle las entradas-salidas reales de la FPGA y usar dicho bloque.
 
 ![**Añadir bloque y usar**](./01_imagenes/A5_include/04.png)
+
+**Nota:** todos los ficheros *.ice *.v deben de estar en el mismo directorio.  
+
+Se pueden descargar los ficheros usados en esta presentación desde el siguiente enlace:  
+
+[fichero verilog, ice y proyecto ejemplo](./A5_include/Ejemplo_instancia_verilog.zip)  
+
+
+
+
 
 
 
