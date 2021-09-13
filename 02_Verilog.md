@@ -49,8 +49,19 @@ Básicamente tenemos dos tipos de datos:
  * **supply0** y **supply1** modela las conexiones de alimentación 
  * Lo más común es el uso de **wire**.
 
-   
-![**Lec06_11**](./01_imagenes/02_Verilog/lec06_11.png)  
+Vamos a ver dos módulos, uno usando **wire** y otro **wand** para ver la diferencia:
+
+~~~
+module uso_wire(A,B,C,D);
+ input A,B,C,D;
+ output f;
+ wire f;
+
+ assign f=A & B;
+ assign f=C | D;
+endmodule
+~~~ 
+
 ![**Lec06_12**](./01_imagenes/02_Verilog/lec06_12.png)  
 ![**Lec06_13**](./01_imagenes/02_Verilog/lec06_13.png)  
 ![**Lec06_14**](./01_imagenes/02_Verilog/lec06_14.png) 
