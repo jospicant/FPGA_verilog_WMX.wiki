@@ -49,10 +49,14 @@ Básicamente tenemos dos tipos de datos:
  * **supply0** y **supply1** modela las conexiones de alimentación 
  * Lo más común es el uso de **wire**.
 
+Podemos ver el uso de **supply0-1** para crear una constante lógica **0/1**
+
+![*supply0_1**](./01_imagenes/02_Verilog/00_supply0_1.png)
+
 Vamos a ver dos módulos, uno usando **wire** y otro **wand** para ver la diferencia:
 
 ~~~
-module uso_wire(A,B,C,D);
+module uso_wire(A,B,C,D,f);
  input A,B,C,D;
  output f;
  wire f;
@@ -61,6 +65,30 @@ module uso_wire(A,B,C,D);
  assign f=C | D;
 endmodule
 ~~~ 
+En este módulo se podría producir un corto en la salida **f** ya que puede concurrir un **1** con un **0** a la vez.
+
+Desde el simulador de la página de **Digitaljs** al intentar sintetizarlo, nos provoca un error diciendo que hay **coincidencia de múltiples fuentes en la salida** f.
+
+![*error*](./01_imagenes/02_Verilog/01_corto_en_Digitaljs.png)
+
+Sin embargo si usamos dicho módulo en **IceStudio**  y **forzamos el corto** con unas entradas que nos produzcan un corto, nos sorprende que se sintetiza correctamente y la salida es un **1**, en este caso se ha producido la **ley del más fuerte** y el **1** ha predominado sobre el **0**, muy probablemente haya creado una conexión **wor** uniendo las dos salidas f en una or, evitando así el posible corto y predominando el **1** sobre el **0**.
+
+![**Icestudio evita corto**](./01_imagenes/02_Verilog/01_corto_sin_wand.png)
+
+Si creamos el mismo módulo pero ahora definimos la **salida** f del tipo **wand**:  
+
+~~~
+module uso_wire(A,B,C,D,f);
+ input A,B,C,D;
+ output f;
+ wand f;             //salida f definida como wand
+
+ assign f=A & B;
+ assign f=C | D;
+endmodule
+~~~ 
+
+
 
 ![**Lec06_12**](./01_imagenes/02_Verilog/lec06_12.png)  
 ![**Lec06_13**](./01_imagenes/02_Verilog/lec06_13.png)  
