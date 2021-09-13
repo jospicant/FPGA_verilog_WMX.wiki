@@ -71,6 +71,9 @@ Desde el simulador de la página de **Digitaljs** al intentar sintetizarlo, nos 
 
 ![*error*](./01_imagenes/02_Verilog/01_corto_en_Digitaljs.png)
 
+Sin embargo si usamos dicho módulo en **IceStudio**  y **forzamos el corto** con unas entradas que nos produzcan un corto, nos sorprende que se sintetiza correctamente y la salida es un **1**, en este caso se ha producido la **ley del más fuerte** y el **1** ha predominado sobre el **0**, muy probablemente haya creado una conexión **wor** uniendo las dos salidas f en una or, evitando así el posible corto y predominando el **1** sobre el **0**.
+
+![**Icestudio evita corto**](./01_imagenes/02_Verilog/01_corto_sin_wand.png)
 
 
 ![**Lec06_12**](./01_imagenes/02_Verilog/lec06_12.png)  
