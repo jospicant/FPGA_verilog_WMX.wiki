@@ -10,6 +10,15 @@ Tenemos la explicación magnífica hecha por **Obijuan** en uno de sus **videobl
 
 [**VideoBlog Obijuan. Uso de Sealase**](https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-26:-Probando-el-analizador-l%C3%B3gico-compatible-Saleae-con-la-FPGA)
 
+Aquí se pueden descargar los **bloques IceStudio** más importantes para el uso de la colección **Icerok**:
+[**Bloque Icerok**](./A2_Analizador_Icerok/icerok-8s-up.ice)  
+[**Adaptador a 1 canal**](./A2_Analizador_Icerok/01-channels.ice)  
+[**Adaptador a 2 canales**](./A2_Analizador_Icerok/02-channels.ice)  
+[**Adaptador a 3 canales**](./A2_Analizador_Icerok/03-channels.ice)  
+[**Adaptador a 4 canales**](./A2_Analizador_Icerok/04-channels.ice)  
+[**Adaptador a 5 canales**](./A2_Analizador_Icerok/05-channels.ice)  
+[**Adaptador a 6 canales**](./A2_Analizador_Icerok/06-channels.ice)  
+
 ## Enlaces
 
 [**Descargas PulseView**](https://sigrok.org/wiki/Downloads)  
