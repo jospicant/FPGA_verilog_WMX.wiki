@@ -96,8 +96,20 @@ La idea era añadir una **and** a las dos salidas coincidentes **f**:
 
 ![**Lec06_13**](./01_imagenes/02_Verilog/lec06_13.png)  
 
+### Valores Lógicos
+
+* Verilog soporta 4 valores lógicos --> **0**,**1**,**x (desconocido)** y **z (Alta impedancia)**
+* Todos los **(net) cables no conectados** se configuran en **alta impedancia**
+* Todas las variables del tipo **reg** se configuran como **x** por defecto, es interesante inicializar las variables a un valor conocido de inicio.
 
 ![**Lec06_15**](./01_imagenes/02_Verilog/lec06_15.png)  
+
+### Fuerza de la señal
+
+En los transistores MOS hay varios puntos en el circuito donde la fuerza de las señales son diferentes. Por lo que si conectamos 2 puntos juntos, los valores de sus señales son diferentes, las fuerzas son diferentes, entonces, la señal con más fuerza domina. Si dos señales de distintas fuerzas coinciden en un mismo punto, la señal más fuerte prevalece.
+
+En la siguiente figura tenemos una tabla de fuerzas:
+
 ![**Lec06_16**](./01_imagenes/02_Verilog/lec06_16.png)  
 
 ## Lectura_7.
