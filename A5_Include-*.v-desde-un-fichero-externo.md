@@ -3,7 +3,7 @@ Una forma de **crear un módulo en IceStudio** es añadir un **fichero *.v** con
 
 Si por ejemplo queremos crear un módulo formado con el siguiente esquemático:
 
-![**Puertas Digitales**](./01_imagenes/A4_include/01.png)
+![**Puertas Digitales**](./01_imagenes/A5_include/01.png)
 
 para lo cual se describió usando el siguiente código verilog creando un fichero **puertas.v** que contiene el módulo en  concreto:
 
