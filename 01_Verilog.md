@@ -13,3 +13,13 @@ Trataremos esquematizar dicha información y usar **IceStudio** para asimilar lo
 
 ## lectura_1. Introducción
 
+[**Lec01_01**](./01_imagenes/01_Verilog/lec01_01.png)  
+[**Lec01_02**](./01_imagenes/01_Verilog/lec01_02.png)  
+[**Lec01_03**](./01_imagenes/01_Verilog/lec01_03.png)  
+[**Lec01_04**](./01_imagenes/01_Verilog/lec01_04png)  
+[**Lec01_05**](./01_imagenes/01_Verilog/lec01_05.png)  
+[**Lec01_06**](./01_imagenes/01_Verilog/lec01_06.png)  
+[**Lec01_07**](./01_imagenes/01_Verilog/lec01_07.png) 
+
+ 
+
