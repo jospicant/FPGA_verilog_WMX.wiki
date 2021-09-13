@@ -15,6 +15,19 @@ En IceStudio la creación del modulo viene implícito al crear un caja de códig
 
 ![**Lec06_04**](./01_imagenes/02_Verilog/lec06_04A.png) 
 
+* La declaración **assign** representa una **asignación continua**  y sigue la estructura:
+~~~
+  assign  variable = expresión;   --> CIRCUITO COMBINACIONAL
+          ( LHS     =   RHS )
+~~~
+ La asignación continua significa que en cuanto cambie alguna variable de la expresión (RHS) la asignación a la variable (LHS ) cambia de inmediato.
+
+ * **LHS** debe ser del **tipo Net** típicamente del tipo **wire** que sería igual a un cable.
+ * **RHS** puede ser del **tipo Reg** o del **tipo Net**
+ * Un módulo verilog puede contener todas las asignaciones **assign** que se necesiten y **suelen ponerse al inicio, después de la declaración de los puertos**.
+ * la declaración **assign** modela un **CIRCUITO COMNINACIONAL**
+
+
 ![**Lec06_06**](./01_imagenes/02_Verilog/lec06_06.png)  
 ![**Lec06_07**](./01_imagenes/02_Verilog/lec06_07.png) 
 ![**Lec06_08**](./01_imagenes/02_Verilog/lec06_08.png)  
