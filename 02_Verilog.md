@@ -34,12 +34,13 @@ Básicamente tenemos dos tipos de datos:
 * **Net** ;  donde normalmente es del tipo **wire** que equivale a un cable eléctrico, una pista... y se usa para realizar las conexiones en las asignaciones, instancias de módulos.
 * **Registro** ; Estas retienen el valor último valor asignado a él, normalmente son elementos de almacenamiento pero a veces también se sintetizan como circuitos combinacionales.
 
+### Tipo NET.
 
-
-
-![**Lec06_08**](./01_imagenes/02_Verilog/lec06_08.png)  
-![**Lec06_09**](./01_imagenes/02_Verilog/lec06_09.png)  
-![**Lec06_10**](./01_imagenes/02_Verilog/lec06_10.png)  
+* Representa conexiones entre elementos hardware
+* Transmiten las señales de forma continua.
+* Por defecto son de ** 1-bit** salvo que se definan vectores como **wire a[3:0]; ** donde tendríamos 4 hilos definidos a[3]..a[0].
+* Por defecto una **net** está en estado de alta impedancia **z**
+   
 ![**Lec06_11**](./01_imagenes/02_Verilog/lec06_11.png)  
 ![**Lec06_12**](./01_imagenes/02_Verilog/lec06_12.png)  
 ![**Lec06_13**](./01_imagenes/02_Verilog/lec06_13.png)  
