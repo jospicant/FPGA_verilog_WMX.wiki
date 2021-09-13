@@ -33,5 +33,15 @@ Una vez introducido el bloque podemos mapearle las entradas-salidas reales de la
 
 ![**Añadir bloque y usar**](./01_imagenes/A5_include/04.png)
 
+**Nota:** todos los ficheros *.ice *.v deben de estar en el mismo directorio.  
+
+Se pueden descargar los ficheros usados en esta presentación desde el siguiente enlace:  
+
+[** fichero verilog, ice y ejemplo **](./A5_include/Ejemplo_instancia_verilog.zip)  
+
+
+
+
+
 
 
