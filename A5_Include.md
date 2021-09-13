@@ -37,7 +37,7 @@ Una vez introducido el bloque podemos mapearle las entradas-salidas reales de la
 
 Se pueden descargar los ficheros usados en esta presentación desde el siguiente enlace:  
 
-[** fichero verilog, ice y ejemplo **](./A5_include/Ejemplo_instancia_verilog.zip)  
+[fichero verilog, ice y proyecto ejemplo](./A5_include/Ejemplo_instancia_verilog.zip)  
 
 
 
