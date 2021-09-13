@@ -11,7 +11,7 @@ Seguiremos la siguiente [**Guía PDF**](./00_Documentos/Nptel-Curso.pdf)
 
 Trataremos esquematizar dicha información y usar **IceStudio** para asimilar los conceptos de una forma lo más práctica posible.
 
-## lectura_1. Introducción
+## lectura_1. Introducción  
 
 ![**Lec01_01**](./01_imagenes/01_Verilog/lec01_01.png)  
 ![**Lec01_02**](./01_imagenes/01_Verilog/lec01_02.png)  
