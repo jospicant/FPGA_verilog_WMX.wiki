@@ -49,6 +49,11 @@ Básicamente tenemos dos tipos de datos:
  * **supply0** y **supply1** modela las conexiones de alimentación 
  * Lo más común es el uso de **wire**.
 
+Podemos ver el uso de **supply0-1** para crear una constante lógica **0/1**
+
+![*supply0_1**](./01_imagenes/02_Verilog/00_supply0_1.png)
+
+
 Vamos a ver dos módulos, uno usando **wire** y otro **wand** para ver la diferencia:
 
 ~~~
