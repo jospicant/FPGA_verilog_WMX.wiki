@@ -25,7 +25,7 @@ En IceStudio la creación del modulo viene implícito al crear un caja de códig
  * **LHS** debe ser del **tipo Net** típicamente del tipo **wire** que sería igual a un cable.
  * **RHS** puede ser del **tipo Reg** o del **tipo Net**
  * Un módulo verilog puede contener todas las asignaciones **assign** que se necesiten y **suelen ponerse al inicio, después de la declaración de los puertos**.
- * la declaración **assign** modela un **CIRCUITO COMNINACIONAL**
+ * la declaración **assign** modela un **CIRCUITO COMBINACIONAL**
 
 ![**Lec06_07**](./01_imagenes/02_Verilog/lec06_07.png) 
 
