@@ -28,6 +28,15 @@ En IceStudio la creación del modulo viene implícito al crear un caja de códig
  * la declaración **assign** modela un **CIRCUITO COMNINACIONAL**
 
 ![**Lec06_07**](./01_imagenes/02_Verilog/lec06_07.png) 
+
+### Tipos de datos.
+Básicamente tenemos dos tipos de datos:  
+* **Net** ;  donde normalmente es del tipo **wire** que equivale a un cable eléctrico, una pista... y se usa para realizar las conexiones en las asignaciones, instancias de módulos.
+* **Registro** ; Estas retienen el valor último valor asignado a él, normalmente son elementos de almacenamiento pero a veces también se sintetizan como circuitos combinacionales.
+
+
+
+
 ![**Lec06_08**](./01_imagenes/02_Verilog/lec06_08.png)  
 ![**Lec06_09**](./01_imagenes/02_Verilog/lec06_09.png)  
 ![**Lec06_10**](./01_imagenes/02_Verilog/lec06_10.png)  
