@@ -92,10 +92,11 @@ Para el caso de **IceStudio** el resultado es el mismo que el anterior ejemplo c
 
 ![**wand**](./01_imagenes/02_Verilog/01_corto_con_wand.png)
 
+La idea era añadir una **and** a las dos salidas coincidentes **f**:
 
-![**Lec06_12**](./01_imagenes/02_Verilog/lec06_12.png)  
 ![**Lec06_13**](./01_imagenes/02_Verilog/lec06_13.png)  
-![**Lec06_14**](./01_imagenes/02_Verilog/lec06_14.png) 
+
+
 ![**Lec06_15**](./01_imagenes/02_Verilog/lec06_15.png)  
 ![**Lec06_16**](./01_imagenes/02_Verilog/lec06_16.png)  
 
