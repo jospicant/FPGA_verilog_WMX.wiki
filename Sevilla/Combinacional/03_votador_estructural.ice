@@ -27,8 +27,8 @@
             "clock": false
           },
           "position": {
-            "x": -944,
-            "y": -1432
+            "x": -640,
+            "y": -1600
           }
         },
         {
@@ -47,8 +47,8 @@
             "clock": false
           },
           "position": {
-            "x": -944,
-            "y": -1384
+            "x": -640,
+            "y": -1512
           }
         },
         {
@@ -66,8 +66,8 @@
             "virtual": true
           },
           "position": {
-            "x": -296,
-            "y": -1384
+            "x": -40,
+            "y": -1512
           }
         },
         {
@@ -86,8 +86,8 @@
             "clock": false
           },
           "position": {
-            "x": -944,
-            "y": -1336
+            "x": -640,
+            "y": -1424
           }
         },
         {
@@ -95,11 +95,11 @@
           "type": "basic.info",
           "data": {
             "info": "\n![Modulo](https://github.com/jospicant/FPGA_verilog_WMX/wiki/Sevilla/Combinacional/03.png)\n\n\n",
-            "readonly": false
+            "readonly": true
           },
           "position": {
-            "x": -936,
-            "y": -1608
+            "x": -1040,
+            "y": -1560
           },
           "size": {
             "width": 752,
@@ -110,7 +110,7 @@
           "id": "cb9724a3-44b5-43ec-a398-8f0c68e516bc",
           "type": "basic.code",
           "data": {
-            "code": "// module votador ( a,b,c,z);\n// input a,b,c;\n// output z;\n\nassign z = (a&b) | (a&c) | (b&c);\n\n//endmodule\n\n",
+            "code": "//module votador(\n// input a,b,c, \n//output reg z)\n \n always @(a,b,c)\n  if(a==1)\n     if(b==1 || c==1)\n       z=1;\n     else \n       z=0;\n  else \n     if(b==1 && c==1)\n       z=1;\n     else\n       z=0;\n//endmodule\n",
             "params": [],
             "ports": {
               "in": [
@@ -132,28 +132,44 @@
             }
           },
           "position": {
-            "x": -808,
-            "y": -1424
+            "x": -488,
+            "y": -1608
           },
           "size": {
-            "width": 464,
-            "height": 136
+            "width": 368,
+            "height": 256
           }
         },
         {
-          "id": "803f3618-ad54-43e8-b974-6a216b16d324",
+          "id": "eb50c72a-0a33-495f-8038-5f06cd155c3c",
           "type": "basic.info",
           "data": {
-            "info": " ### DESCRIPCIÓN ESTRUCTURAL -->      Modelamos circuitos combinacionales\n\n\n\n",
-            "readonly": false
+            "info": "## DESCRIPCIÓN PROCEDIMENTAl. always @(lista de sensibilidad)\n",
+            "readonly": true
           },
           "position": {
-            "x": -944,
-            "y": -1256
+            "x": -704,
+            "y": -1672
           },
           "size": {
-            "width": 976,
-            "height": 160
+            "width": 784,
+            "height": 40
+          }
+        },
+        {
+          "id": "0782a857-2772-49c2-98de-9883997b73c4",
+          "type": "basic.info",
+          "data": {
+            "info": "\n* Permite el uso de estructuras de control ( if ..else...otras)\n* Es una descripción algorítmica igual que el software\n* Facilita crear funciones complejas\n",
+            "readonly": true
+          },
+          "position": {
+            "x": -504,
+            "y": -1328
+          },
+          "size": {
+            "width": 544,
+            "height": 88
           }
         }
       ],
