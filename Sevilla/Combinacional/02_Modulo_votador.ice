@@ -27,8 +27,8 @@
             "clock": false
           },
           "position": {
-            "x": -608,
-            "y": -888
+            "x": -1056,
+            "y": -968
           }
         },
         {
@@ -47,8 +47,8 @@
             "clock": false
           },
           "position": {
-            "x": -608,
-            "y": -816
+            "x": -1056,
+            "y": -896
           }
         },
         {
@@ -66,8 +66,8 @@
             "virtual": true
           },
           "position": {
-            "x": 248,
-            "y": -816
+            "x": -200,
+            "y": -896
           }
         },
         {
@@ -86,8 +86,8 @@
             "clock": false
           },
           "position": {
-            "x": -608,
-            "y": -752
+            "x": -1056,
+            "y": -832
           }
         },
         {
@@ -95,11 +95,11 @@
           "type": "basic.info",
           "data": {
             "info": "\n![Modulo](https://github.com/jospicant/FPGA_verilog_WMX/wiki/Sevilla/Combinacional/02.png)\n\n\n",
-            "readonly": false
+            "readonly": true
           },
           "position": {
-            "x": -416,
-            "y": -1064
+            "x": -960,
+            "y": -1400
           },
           "size": {
             "width": 752,
@@ -110,7 +110,7 @@
           "id": "cb9724a3-44b5-43ec-a398-8f0c68e516bc",
           "type": "basic.code",
           "data": {
-            "code": "// module votador ( a,b,c,z);\n// input a,b,c;\n// output z;\n\nassign z = (a&b) | (a&c) | (b&c);\n\n//endmodule",
+            "code": "// module votador ( a,b,c,z);\n// input a,b,c;\n// output z;\n\nassign z = (a&b) | (a&c) | (b&c);\n\n//endmodule\n\n",
             "params": [],
             "ports": {
               "in": [
@@ -132,12 +132,28 @@
             }
           },
           "position": {
-            "x": -384,
-            "y": -888
+            "x": -832,
+            "y": -968
           },
           "size": {
             "width": 560,
             "height": 200
+          }
+        },
+        {
+          "id": "803f3618-ad54-43e8-b974-6a216b16d324",
+          "type": "basic.info",
+          "data": {
+            "info": "**assign variable = expresión  **   Se crean circuitos **COMBINACIONALES**    \n* Todas las sentencias **assign** se ejecutan de forma concurrente\n* Suelen ponerse al inicio del módulo después de la asignación de las variables\n* Las asignaciones son de forma continua (como un combinacional), un cambio en la entrada produce un cambio en la salida\n* \n\n\n",
+            "readonly": false
+          },
+          "position": {
+            "x": -864,
+            "y": -752
+          },
+          "size": {
+            "width": 1024,
+            "height": 104
           }
         }
       ],
