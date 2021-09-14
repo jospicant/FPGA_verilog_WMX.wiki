@@ -27,8 +27,8 @@
             "clock": false
           },
           "position": {
-            "x": -1056,
-            "y": -968
+            "x": -944,
+            "y": -1432
           }
         },
         {
@@ -47,8 +47,8 @@
             "clock": false
           },
           "position": {
-            "x": -1056,
-            "y": -896
+            "x": -944,
+            "y": -1384
           }
         },
         {
@@ -66,8 +66,8 @@
             "virtual": true
           },
           "position": {
-            "x": -200,
-            "y": -896
+            "x": -296,
+            "y": -1384
           }
         },
         {
@@ -86,8 +86,8 @@
             "clock": false
           },
           "position": {
-            "x": -1056,
-            "y": -832
+            "x": -944,
+            "y": -1336
           }
         },
         {
@@ -98,8 +98,8 @@
             "readonly": true
           },
           "position": {
-            "x": -960,
-            "y": -1400
+            "x": -936,
+            "y": -1608
           },
           "size": {
             "width": 752,
@@ -132,28 +132,28 @@
             }
           },
           "position": {
-            "x": -832,
-            "y": -968
+            "x": -808,
+            "y": -1424
           },
           "size": {
-            "width": 560,
-            "height": 200
+            "width": 464,
+            "height": 136
           }
         },
         {
           "id": "803f3618-ad54-43e8-b974-6a216b16d324",
           "type": "basic.info",
           "data": {
-            "info": "**assign variable = expresión  **   Se crean circuitos **COMBINACIONALES**    \n* Todas las sentencias **assign** se ejecutan de forma concurrente\n* Suelen ponerse al inicio del módulo después de la asignación de las variables\n* Las asignaciones son de forma continua (como un combinacional), un cambio en la entrada produce un cambio en la salida\n* \n\n\n",
-            "readonly": false
+            "info": " ### DESCRIPCIÓN FUNCIONAL     -->      Modelamos circuitos combinacionales\n* Asignamos a la salida una función  mediante la declaración **assign  salida = f (a,b,c...)**\n* Todas las sentencias **assign** se ejecutan de forma concurrente\n* Suelen ponerse al inicio del módulo después de la asignación de las variables\n* Las asignaciones son de forma continua (como un combinacional), un cambio en la entrada produce un cambio en la salida\n\n\n\n",
+            "readonly": true
           },
           "position": {
-            "x": -864,
-            "y": -752
+            "x": -944,
+            "y": -1256
           },
           "size": {
-            "width": 1024,
-            "height": 104
+            "width": 976,
+            "height": 160
           }
         }
       ],
