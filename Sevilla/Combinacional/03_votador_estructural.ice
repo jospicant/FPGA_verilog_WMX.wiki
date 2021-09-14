@@ -27,8 +27,8 @@
             "clock": false
           },
           "position": {
-            "x": -640,
-            "y": -1600
+            "x": -624,
+            "y": -1608
           }
         },
         {
@@ -47,8 +47,8 @@
             "clock": false
           },
           "position": {
-            "x": -640,
-            "y": -1512
+            "x": -624,
+            "y": -1552
           }
         },
         {
@@ -66,8 +66,8 @@
             "virtual": true
           },
           "position": {
-            "x": -40,
-            "y": -1512
+            "x": -32,
+            "y": -1552
           }
         },
         {
@@ -86,8 +86,8 @@
             "clock": false
           },
           "position": {
-            "x": -640,
-            "y": -1424
+            "x": -624,
+            "y": -1496
           }
         },
         {
@@ -98,8 +98,8 @@
             "readonly": true
           },
           "position": {
-            "x": -1040,
-            "y": -1560
+            "x": -1000,
+            "y": -1608
           },
           "size": {
             "width": 752,
@@ -110,7 +110,7 @@
           "id": "cb9724a3-44b5-43ec-a398-8f0c68e516bc",
           "type": "basic.code",
           "data": {
-            "code": "//module votador(\n// input a,b,c, \n//output reg z)\n \n always @(a,b,c)\n  if(a==1)\n     if(b==1 || c==1)\n       z=1;\n     else \n       z=0;\n  else \n     if(b==1 && c==1)\n       z=1;\n     else\n       z=0;\n//endmodule\n",
+            "code": "//module votador( input a,b,c, output z)\n \n wire out1,out2,out3; //cableado interno\n \n and and1(out1,a,b); //instancias ANDs-OR\n and and2(out2,b,c);\n and and3(out3,a,c);\n or or1(z,out1,out2,out3);\n//endmodule\n",
             "params": [],
             "ports": {
               "in": [
@@ -136,36 +136,36 @@
             "y": -1608
           },
           "size": {
-            "width": 368,
-            "height": 256
+            "width": 424,
+            "height": 168
           }
         },
         {
           "id": "eb50c72a-0a33-495f-8038-5f06cd155c3c",
           "type": "basic.info",
           "data": {
-            "info": "## DESCRIPCIÓN PROCEDIMENTAl. always @(lista de sensibilidad)\n",
+            "info": "# DESCRIPCIÓN ESTRUCTURAL. \n",
             "readonly": true
           },
           "position": {
-            "x": -704,
+            "x": -488,
             "y": -1672
           },
           "size": {
-            "width": 784,
-            "height": 40
+            "width": 408,
+            "height": 32
           }
         },
         {
           "id": "0782a857-2772-49c2-98de-9883997b73c4",
           "type": "basic.info",
           "data": {
-            "info": "\n* Permite el uso de estructuras de control ( if ..else...otras)\n* Es una descripción algorítmica igual que el software\n* Facilita crear funciones complejas\n",
+            "info": "* Es equivalente a la construcción de un esquemático\n* Se conectan módulos ya definidos (se instancian para añadirlos)\n* Se unen mediante conexiones tipo **wire**\n",
             "readonly": true
           },
           "position": {
-            "x": -504,
-            "y": -1328
+            "x": -904,
+            "y": -1424
           },
           "size": {
             "width": 544,
