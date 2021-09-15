@@ -110,7 +110,7 @@
           "id": "cb9724a3-44b5-43ec-a398-8f0c68e516bc",
           "type": "basic.code",
           "data": {
-            "code": "//module votador( input a,b,c, output z)\n \n wire out1,out2,out3; //cableado interno\n \n and and1(out1,a,b); //instancias ANDs-OR\n and and2(out2,b,c);\n and and3(out3,a,c);\n or or1(z,out1,out2,out3);\n//endmodule\n",
+            "code": "//module votador( input a,b,c, output z);\n \n wire out1,out2,out3; //cableado interno\n \n and and1(out1,a,b); //instancias ANDs-OR\n and and2(out2,b,c);\n and and3(out3,a,c);\n or or1(z,out1,out2,out3);\n//endmodule\n",
             "params": [],
             "ports": {
               "in": [
