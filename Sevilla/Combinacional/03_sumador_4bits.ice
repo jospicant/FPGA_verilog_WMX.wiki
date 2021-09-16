@@ -342,8 +342,8 @@
             "readonly": true
           },
           "position": {
-            "x": -224,
-            "y": -328
+            "x": -192,
+            "y": -352
           },
           "size": {
             "width": 1048,

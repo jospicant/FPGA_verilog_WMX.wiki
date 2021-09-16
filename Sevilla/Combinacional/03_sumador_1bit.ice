@@ -12,7 +12,46 @@
     "graph": {
       "blocks": [
         {
-          "id": "0ef95826-791a-45c8-b723-1a03ffaf34b5",
+          "id": "3d115af2-179b-42c1-9482-95f15347bac6",
+          "type": "basic.input",
+          "data": {
+            "name": "Cin",
+            "pins": [
+              {
+                "index": "0",
+                "name": "NULL",
+                "value": "NULL"
+              }
+            ],
+            "virtual": true,
+            "clock": false
+          },
+          "position": {
+            "x": -192,
+            "y": 80
+          }
+        },
+        {
+          "id": "2d7483c2-0394-4841-b218-6e044e0cb00b",
+          "type": "basic.output",
+          "data": {
+            "name": "s",
+            "pins": [
+              {
+                "index": "0",
+                "name": "NULL",
+                "value": "NULL"
+              }
+            ],
+            "virtual": true
+          },
+          "position": {
+            "x": 432,
+            "y": 96
+          }
+        },
+        {
+          "id": "68fe3dd9-4441-4405-ac07-6fb2d5cbfb8e",
           "type": "basic.input",
           "data": {
             "name": "a",
@@ -27,15 +66,15 @@
             "clock": false
           },
           "position": {
-            "x": 72,
-            "y": 32
+            "x": -192,
+            "y": 136
           }
         },
         {
-          "id": "60a34f03-13f2-48c9-a06e-5a52cea2c961",
+          "id": "1573e659-b934-48b4-96d9-f883c11fa2a9",
           "type": "basic.output",
           "data": {
-            "name": "s",
+            "name": "Cout",
             "pins": [
               {
                 "index": "0",
@@ -46,12 +85,12 @@
             "virtual": true
           },
           "position": {
-            "x": 720,
-            "y": 40
+            "x": 432,
+            "y": 176
           }
         },
         {
-          "id": "e41df916-8f24-4bf0-8512-9113401eff96",
+          "id": "be1ec762-1e0c-4e45-a238-48dbeece8e72",
           "type": "basic.input",
           "data": {
             "name": "b",
@@ -66,65 +105,42 @@
             "clock": false
           },
           "position": {
-            "x": 72,
-            "y": 80
+            "x": -192,
+            "y": 192
           }
         },
         {
-          "id": "22b9857e-d6d9-4567-b9e2-b15115edf371",
-          "type": "basic.output",
+          "id": "1196ab32-1272-46c7-9070-ff4ccee0b4d8",
+          "type": "basic.info",
           "data": {
-            "name": "cout",
-            "pins": [
-              {
-                "index": "0",
-                "name": "NULL",
-                "value": "NULL"
-              }
-            ],
-            "virtual": true
+            "info": "\n![Modulo](https://github.com/jospicant/FPGA_verilog_WMX/wiki/Sevilla/Combinacional/05.png)\n",
+            "readonly": true
           },
           "position": {
-            "x": 720,
-            "y": 112
-          }
-        },
-        {
-          "id": "624ee036-2f2a-4d10-a9c8-a3af1b051729",
-          "type": "basic.input",
-          "data": {
-            "name": "cin",
-            "pins": [
-              {
-                "index": "0",
-                "name": "NULL",
-                "value": "NULL"
-              }
-            ],
-            "virtual": true,
-            "clock": false
+            "x": -560,
+            "y": -64
           },
-          "position": {
-            "x": 72,
-            "y": 128
+          "size": {
+            "width": 1016,
+            "height": 120
           }
         },
         {
-          "id": "07f52880-385d-45ee-b661-59038834c00c",
+          "id": "06fc32b7-0672-46d3-8c37-4d84c3d85556",
           "type": "basic.code",
           "data": {
-            "code": "//module fulladder( input a, input b, \r\n// input cin,  output s,  output cout);\r\n \r\n assign s = a ^ b ^ cin;\r\n assign cout = a & b | a & cin | b & cin;\r\n \r\n//endmodule",
+            "code": "\n//module fulladder( input a, input b, \n// input Cin,  output s,  output Cout);\n \n assign s = a ^ b ^ Cin;\n assign Cout = a & b | a & Cin | b & Cin;\n \n//endmodule",
             "params": [],
             "ports": {
               "in": [
+                {
+                  "name": "Cin"
+                },
                 {
                   "name": "a"
                 },
                 {
                   "name": "b"
-                },
-                {
-                  "name": "cin"
                 }
               ],
               "out": [
@@ -132,69 +148,69 @@
                   "name": "s"
                 },
                 {
-                  "name": "cout"
+                  "name": "Cout"
                 }
               ]
             }
           },
           "position": {
-            "x": 216,
-            "y": 40
+            "x": -40,
+            "y": 88
           },
           "size": {
-            "width": 464,
-            "height": 136
+            "width": 416,
+            "height": 160
           }
         }
       ],
       "wires": [
         {
           "source": {
-            "block": "0ef95826-791a-45c8-b723-1a03ffaf34b5",
+            "block": "3d115af2-179b-42c1-9482-95f15347bac6",
             "port": "out"
           },
           "target": {
-            "block": "07f52880-385d-45ee-b661-59038834c00c",
+            "block": "06fc32b7-0672-46d3-8c37-4d84c3d85556",
+            "port": "Cin"
+          }
+        },
+        {
+          "source": {
+            "block": "68fe3dd9-4441-4405-ac07-6fb2d5cbfb8e",
+            "port": "out"
+          },
+          "target": {
+            "block": "06fc32b7-0672-46d3-8c37-4d84c3d85556",
             "port": "a"
           }
         },
         {
           "source": {
-            "block": "e41df916-8f24-4bf0-8512-9113401eff96",
+            "block": "be1ec762-1e0c-4e45-a238-48dbeece8e72",
             "port": "out"
           },
           "target": {
-            "block": "07f52880-385d-45ee-b661-59038834c00c",
+            "block": "06fc32b7-0672-46d3-8c37-4d84c3d85556",
             "port": "b"
           }
         },
         {
           "source": {
-            "block": "624ee036-2f2a-4d10-a9c8-a3af1b051729",
-            "port": "out"
-          },
-          "target": {
-            "block": "07f52880-385d-45ee-b661-59038834c00c",
-            "port": "cin"
-          }
-        },
-        {
-          "source": {
-            "block": "07f52880-385d-45ee-b661-59038834c00c",
+            "block": "06fc32b7-0672-46d3-8c37-4d84c3d85556",
             "port": "s"
           },
           "target": {
-            "block": "60a34f03-13f2-48c9-a06e-5a52cea2c961",
+            "block": "2d7483c2-0394-4841-b218-6e044e0cb00b",
             "port": "in"
           }
         },
         {
           "source": {
-            "block": "07f52880-385d-45ee-b661-59038834c00c",
-            "port": "cout"
+            "block": "06fc32b7-0672-46d3-8c37-4d84c3d85556",
+            "port": "Cout"
           },
           "target": {
-            "block": "22b9857e-d6d9-4567-b9e2-b15115edf371",
+            "block": "1573e659-b934-48b4-96d9-f883c11fa2a9",
             "port": "in"
           }
         }
