@@ -18,4 +18,21 @@ module numero_doce( output [3:0] out1, output [3:0] out2);
 endmodule
 
 ~~~
+* Todas las sentencias **assign** se ejecutan de forma concurrente
+
+~~~
+
+module otro_ejemplo (
+ input x, y, z,
+ output f1, f2
+ );
+ assign f1 = x & y;          
+ assign f2 = f1 & z;   //   f2 = x & y & z 
+
+endmodule
+
+
+~~~
+
+
 
