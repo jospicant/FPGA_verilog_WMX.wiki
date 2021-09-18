@@ -34,5 +34,13 @@ endmodule
 
 ~~~
 
+## La sentencia always @(lista de sensibildad)
+
+* Tanto los bloques **always** como las sentencias de asignación **assign** se ejecutan todas de forma concurrente.
+* la **lista de sensibilidad* es una lista de señales y el bloque se ejecuta si alguna de las señales de sensibilidad cambia.
+* Si hay varias sentencias dentro del bloque **always** --> se delimita el bloque con las palabras reservadas **begin** ... **end**
+* **NOTA:** Si se está describiendo un bloque combinacional, la lista de sensibilidad **debe contener todas las entradas del componente** para evitar errores, se puede usar **always @(*)** donde con * quedan todas las señales incluidas.
+
+
 
 
