@@ -45,6 +45,15 @@ endmodule
 * Si hay varias sentencias dentro del bloque **always** --> se delimita el bloque con las palabras reservadas **begin** ... **end**
 * **NOTA:** Si se está describiendo un bloque combinacional, la lista de sensibilidad **debe contener todas las entradas del componente** para evitar errores, se puede usar **always @(*)** donde con * quedan todas las señales incluidas.
 
+## Operadores
+
+~~~
+Operador Ejemplo de código Verilog
+& c = a&b; // Operación AND de todos los bits
+| c = a|b; // Operación OR de todos los bits
+^ c = a^b; // Operación XOR de todos los bits
+~ b = ~a; // Inversión de todo los bit
+~~~
 
 
 
