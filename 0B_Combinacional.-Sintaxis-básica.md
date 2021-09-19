@@ -48,11 +48,12 @@ endmodule
 ## Operadores
 
 ~~~
-Operador Ejemplo de código Verilog
-& c = a&b; // Operación AND de todos los bits
-| c = a|b; // Operación OR de todos los bits
-^ c = a^b; // Operación XOR de todos los bits
-~ b = ~a; // Inversión de todo los bit
+
+  &   c = a&b; // Operación AND de todos los bits
+  |   c = a|b; // Operación OR de todos los bits
+  ^   c = a^b; // Operación XOR de todos los bits
+  ~   b = ~a; // Inversión de todo los bit
+
 ~~~
 
 
