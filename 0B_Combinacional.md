@@ -1,3 +1,4 @@
+## Estructura básica de un módulo en Verilog 
 
 ![01](./01_imagenes/0B_Combinacional/01.png)
 ![02](./01_imagenes/0B_Combinacional/02.png)
