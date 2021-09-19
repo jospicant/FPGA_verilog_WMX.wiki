@@ -13,7 +13,7 @@
   * **Hexadecimal:** 8'h2A     --> 8 bits **h** hex
   * **Decimal:** 8'd42 ó 42    --> 8 bits **d** decimal
 
-* Podríamos crear un valor constante simplemente asignando el valor numérico en el formato que se desee a una salida concreta, como ejemplos:
+* Podríamos **crear una constante** simplemente asignando el valor numérico en el formato que se desee a una salida concreta, como ejemplos:
 
 ~~~
 module numero_doce( output [3:0] out1, output [3:0] out2);
