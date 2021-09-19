@@ -180,7 +180,14 @@ endmodule
 * Es muy útil en la definición de máquinas de estados
 
 ~~~
-   module constantes(
+   module constante(output [7:0] n)
+   
+     parameter [7:0] numero = 8'b0101_0101;
+
+     assign n = numero;
+  
+   endmodule
+
 ~~~
 
 
