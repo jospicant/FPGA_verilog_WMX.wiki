@@ -22,9 +22,9 @@
 
 ![05](./01_imagenes/0B_Combinacional/05.png)
 ![06](./01_imagenes/0B_Combinacional/06.png)
-![07](./01_imagenes/0B_Combinacional/07A.png)
-![07](./01_imagenes/0B_Combinacional/07B.png)
-![07](./01_imagenes/0B_Combinacional/07C.png)
+![07](./01_imagenes/0B_Combinacional/07_A.png)
+![07](./01_imagenes/0B_Combinacional/07_B.png)
+![07](./01_imagenes/0B_Combinacional/07_C.png)
 ![08](./01_imagenes/0B_Combinacional/08.png)
 ![09](./01_imagenes/0B_Combinacional/09.png)
 ![10](./01_imagenes/0B_Combinacional/10.png)
