@@ -118,6 +118,8 @@ endmodule
 
 ## Sentencias condicionales
 
+### if else
+
 * **if.. else..** sólo se puede usar en procedimientos **always @()**
 * Se usan los **operadores lógicos y relaciones**.
 
