@@ -1,6 +1,6 @@
 ## ¿Cómo DEBUGEAR por el puerto serie usando el plugin SERIAL_TERM?
 
-* Nuestra Alhambra II tiene dos puertos serie predefinidos:
+* Nuestra Alhambra II (otras FPGAS con chip FTDI también ) tiene dos puertos serie predefinidos:
 
   * Un puerto serie a través del cual se instala el **bitStream** creado al sintetizar un proyecto. En **Administración de dispositivos** en **libusb USB Devices** aparece como **Alhambra II v1.0A-B07-417 (Interface0)** (**Interface0 --> cargar el bitStream**).
   * Un puerto serie que se crea por un puerto COM_X cuyas patillas de **Transmisión TX y Recepción RX** tienen su pin asociado en Icestudio y se puede usar para transmitir y recibir datos usando un módulo serie de IceStudio. **(Interface 1 --> puerto comunicaciones COM_X )**
@@ -11,5 +11,6 @@
 
 * **Nota:** La recepción por **SERIAL TERM* muestra los datos recibidos en ASCII por lo que si se envía por ejemplo 0000_0000 en binario no se mostrará nada en pantalla, por otra parte sólo interpreta 8 bits por lo que no valdría para debuguear envíos de palabras mayores de 8 bits para ello se puede usar un software como **ScriptCommunicator**.
 
-* **Ejemplo:** Se puede usar para debuguear la salida de un contador que se incrementa cada X sg, enviando el valor del contador convertido de **binario a ASCII** por el puerto serie y siendo capturado este por el terminal serie
+* **Ejemplo:** Se puede usar para debuguear la salida de un contador que se incrementa cada X sg, enviando el valor del contador convertido de **binario a ASCII** por el puerto serie y siendo capturado este por el terminal serie.
+
 
