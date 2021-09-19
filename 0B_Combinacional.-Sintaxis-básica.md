@@ -56,7 +56,7 @@ endmodule
     ~   b = ~a;        // Inversión de todo los bits
    ~&   d = a ~& b;    // Operador NAND a nivel de bits
    ~|   d = a ~| b;    // Operador NOR a nivel de bits
-   ~^   d = a ~^ b;    // Operador EXNOR a nivel de bit
+   ~^   d = a ~^ b;    // Operador EXNOR a nivel de bits
 
 ~~~
 
@@ -82,6 +82,47 @@ endmodule
 
 ~~~
 
+### Operadores lógicos
+
+* No confundirlos con los operadores a nivel de bits.
+
+~~~
+
+   &&      a && b;     // Devuelve 1 si a y b son verdaderos
+   ||      a || b;     // Devuelve 1 si a ó b es verdadero
+    !      !a;         // Devuelve 1 si a es falso ó 0 si a verdadero
+                 
+~~~
+
+### Operadores aritméticos
+
+~~~
+
+    *    c = a * b; // Multiplicación
+    /    c = a / b; // División 
+    +    sum = a + b; // Suma de a+b
+    -    resta = a - b; // Resta
+
+~~~
+
+### Otros operadores
+
+~~~
+    <<      b = a << 1;          //Desplazamiento a la izq. de un bit
+    >>      b = a >> 1;          //Desplazamiento a la der. de un bit
+    ?:      c = sel ? a : b;     // si sel es cierto c = a, sino c = b
+    {}      {a, b, c} = 3'b101;  // Concatenación: 
+                                 // Asigna una palabra a bits
+                                 // individuales: a=1, b=0 y c=
+~~~
+
+## Sentencias condicionales
+
+* **if.. else..** sólo se puede usar en procedimientos **always @()**
+* Se usan los operadores lñogicos y relaciones.
+
+~~~
+~~~
 
 
 
