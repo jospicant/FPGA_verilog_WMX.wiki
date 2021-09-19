@@ -28,13 +28,26 @@
 ![07](./01_imagenes/0B_Combinacional/07_A.png)
 
 * Partiendo de dicho **módulo sumador** se pueden crear módulos más complejos a partir de **instancias** de módulos y la unión de estos.
-* La **instancia (añadir un módulo)** se puede realizar de **dos formas** con una **conexión posicional** donde en la instancia que se crea, se debe **conocer el orden de las señales** del módulo que se está creando para poner el mismo orden de las señales a crear y coincidan con las del módulo original o **conexión nombrada** donde no haría falta tener en cuenta el orden de las señales del módulo original que se está instanciando, pero se deben relacionar **poniendo un punto** delante del nombre.
+
+* La **instancia (añadir un módulo)** se puede realizar de **dos formas** con una **conexión posicional** donde en la instancia que se crea, se debe **conocer el orden de las señales** del módulo que se está creando para poner el mismo orden de las señales a crear y coincidan con las del módulo original o **conexión nombrada** donde no haría falta tener en cuenta el orden de las señales del módulo original que se está instanciando, pero se deben relacionar **poniendo un punto** delante del nombre de la señal.
 
 ![07](./01_imagenes/0B_Combinacional/07_B.png)
+
 ![07](./01_imagenes/0B_Combinacional/07_C.png)
+
+* Aquí podemos ver un ejemplo del **sumador completo** en Icestudio donde vemos dos **sentencias assign** que corren en paralelo ( 2 circuitos combinacionales que describen al sumador completo)
+
 ![08](./01_imagenes/0B_Combinacional/08.png)
+
+* Vemos como partiendo de un **módulo sumador completo** podemos crear en **Icestudio** de una forma muy sencilla la estructura jerárquica necesaria para crear un módulo **sumador completo de 4 bits** con su señal de **acarreo de entrada y salida**, IceStudio nos facilita dichas tareas.
+
 ![09](./01_imagenes/0B_Combinacional/09.png)
+
+* Podemos ver un ejemplo de **sumador completo de 1 bit** realizado añadiendo el módulo creado como bloque a partir del cual se añaden las señales pertinentes.
+
 ![10](./01_imagenes/0B_Combinacional/10.png)
+
+# Verilog. 
 
 * Verilog **distingue** entre **mayúsculas y minúsculas**.
 * Los comentarios de una línea de escriben con la doble barra **// comentario** 
