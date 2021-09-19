@@ -22,7 +22,13 @@
 
 ![05](./01_imagenes/0B_Combinacional/05.png)
 ![06](./01_imagenes/0B_Combinacional/06.png)
+
+* Podemos ver la **construcción jerárquica** partiendo de la creación de un módulo **Sumador completo** como el de la siguiente figura:
+
 ![07](./01_imagenes/0B_Combinacional/07_A.png)
+
+* Partiendo de dicho *módulo sumador** se pueden crear módulos más complejos a partir de **instancias** de módulos y la unión de estos.
+* La **instancia (añadir un módulo)** se puede realizar de **dos formas** con una **conexión posicional** donde en la instancia que se crea se debe **conocer el orden de las señales** del módulo que se está creando para poner el mismo orden de las señales a crear y coincidan con las del módulo original o **conexión nombrada** donde no haría falta tener en cuenta el orden de las señales del módulo original que se está instanciando, pero es necesario saber el nombre de las señales del módulo original y de la señal
 ![07](./01_imagenes/0B_Combinacional/07_B.png)
 ![07](./01_imagenes/0B_Combinacional/07_C.png)
 ![08](./01_imagenes/0B_Combinacional/08.png)
