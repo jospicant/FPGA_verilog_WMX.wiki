@@ -5,6 +5,7 @@
  [ **Telegram FPGA** ]                     https://t.me/FPGAwars  
  [ **Telegram Colotligth** ]               https://t.me/colorlight_FPGA  
  [ **VERSIONES ICESTUDIO**]                https://github.com/FPGAwars/icestudio/releases/  
+ [ **VERSIONES IceStudio**]                https://downloads.icestudio.io/
  [ **Colecciones**]                        https://github.com/FPGAwars/iceK/wiki#normal-use-standard-installation    
  [ **Obijuan_Electronica Digital**]        https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki  
  [ **Obijuan verilog** ]                   https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki  
