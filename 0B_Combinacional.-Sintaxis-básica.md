@@ -174,4 +174,17 @@ endmodule
 
 ~~~
 
+## Uso de PARAMETER
+
+* dentro de un módulo se pueden definir variables con valores constantes mediante el uso de la palabra clave **parameter** 
+* Es muy útil en la definición de máquinas de estados
+
+~~~
+   module constantes(
+~~~
+
+
+
+
+
 
