@@ -49,12 +49,25 @@ endmodule
 
 ~~~
 
-  &   c = a&b; // Operación AND de todos los bits
-  |   c = a|b; // Operación OR de todos los bits
-  ^   c = a^b; // Operación XOR de todos los bits
-  ~   b = ~a; // Inversión de todo los bit
+    &   c = a & b;     // Operación AND de todos los bits
+    |   c = a | b;     // Operación OR de todos los bits
+    ^   c = a ^ b;     // Operación XOR de todos los bits
+    ~   b = ~a;        // Inversión de todo los bits
+   ~&   d = a ~& b;    // Operador NAND a nivel de bits
+   ~|   d = a ~| b;    // Operador NOR a nivel de bits
+   ~^   d = a ~^ b;    // Operador EXNOR a nivel de bit
 
 ~~~
+
+* Como ejemplo podemos realizar el complemento a 2 de un número:
+
+~~~
+   module Ca2( input [7:0] n, output [7:0] ca2);
+      assign ca2 = ~n + 8'b0000_0001 ; // Ca2 = Ca1 + 1;
+   endmodule
+~~~
+
+
 
 
 
