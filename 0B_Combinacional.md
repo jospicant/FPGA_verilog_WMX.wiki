@@ -1,4 +1,4 @@
-## Estructura básica de un módulo en Verilog 
+# Estructura básica de un módulo en Verilog 
 
 * Un módulo en verilog vendrá definido dentro delas palabras claves **module... endmodule**
 * **Se definirán los puertos de entrada-salida** así como **el tipo** de señal que manejan.
@@ -6,11 +6,20 @@
 
 ![01](./01_imagenes/0B_Combinacional/01.png)
 
-## Formas de describir un módulo.
+# Formas de describir un módulo.
+
+## DESCRIPCIÓN ESTRUCTURAL
 
 ![02](./01_imagenes/0B_Combinacional/02.png)
+
+## DESCRIPCIÓN FUNCIONAL
+
 ![03](./01_imagenes/0B_Combinacional/03.png)
+
+## DESCRIPCIÓN PROCEDIMENTAL
+
 ![04](./01_imagenes/0B_Combinacional/04.png)
+
 ![05](./01_imagenes/0B_Combinacional/05.png)
 ![06](./01_imagenes/0B_Combinacional/06.png)
 ![07](./01_imagenes/0B_Combinacional/07.png)
