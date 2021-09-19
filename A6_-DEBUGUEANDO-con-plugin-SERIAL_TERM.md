@@ -13,4 +13,9 @@
 
 * **Ejemplo:** Se puede usar para debuguear la salida de un contador que se incrementa cada X sg, enviando el valor del contador convertido de **binario a ASCII** por el puerto serie y siendo capturado este por el terminal serie.
 
+* Podemos ver el ejemplo en la siguiente imagen:
+
+![contador](./01_imagenes/A6_serial_term/01_contador.png)
+
+
 
