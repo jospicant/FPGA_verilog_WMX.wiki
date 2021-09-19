@@ -148,4 +148,30 @@ endmodule
 
 ~~~
 
+### Sentencia case().. endcase
+
+* Se usa dentro de un proceso **always**
+* Si todas las combinaciones no están disponibles, se debe usas **default** para no dejar nada indefinido y realizar una buena síntensis
+
+* Podemos ver el ejemplo de un mltiplexor:
+~~~
+  module mux8_1( input [7:0] in, input s[2:0], output out);
+  
+    reg out;  // las asignaciones de salida deben ser del tipo reg en un always
+
+    always @(s, in)
+        case (s)
+                3'h0: out = in[0];
+                3'h1: out = in[1];
+                3'h2: out = in[2];
+                3'h3: out = in[3];
+                3'h4: out = in[4];
+                3'h5: out = in[5];
+                3'h6: out = in[6];
+             default: out = in[7];
+         endcase
+  endmodule 
+
+~~~
+
 
