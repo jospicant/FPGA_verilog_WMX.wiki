@@ -1,7 +1,7 @@
 ## Estructura básica de un módulo en Verilog 
 
 * Un módulo en verilog vendrá definido dentro delas palabras claves **module... endmodule**
-* Se definirán los pines de entrada-salida así como el tipo al que pertenecen
+* **Se definirán los puertos de entrada-salida** así como **el tipo** de señal que manejan.
 * Por defecto si no se define el tipo de señal, esta será del tipo **wire**
 
 
