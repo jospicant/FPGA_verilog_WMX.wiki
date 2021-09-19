@@ -119,11 +119,31 @@ endmodule
 ## Sentencias condicionales
 
 * **if.. else..** sólo se puede usar en procedimientos **always @()**
-* Se usan los operadores lñogicos y relaciones.
+* Se usan los **operadores lógicos y relaciones**.
 
 ~~~
+  module comparador( input [3:0] a, input [3:0] b, 
+                     output mayor,   // si a < b => (mayor,igual,menor) = (0,0,1)
+                     output igual,   // si a = b => (mayor,igual,menor) = (0,1,0)
+                     output menor );
+
+   reg mayor, menor, igual; // en un always deben ser del tipo reg
+ 
+   always @(a, b)   // la lista contiene a todos las entradas del módulo
+     begin
+        mayor = 0;      // valores por defecto  
+        menor = 0;      // si se diese un caso desconocido estos serían los valores por defecto
+        igual = 0; 
+
+        if (a > b)      // Se deben contemplar todas las posibilidades para una buena síntesis
+           mayor =1;
+        else if (a < b)
+           menor = 1;
+        else
+           igual = 1;
+      end
+  endmodule
+
 ~~~
-
-
 
 
