@@ -47,7 +47,11 @@
 
 ![10](./01_imagenes/0B_Combinacional/10.png)
 
-# Verilog. 
+* Podemos descargar la colección **Semana2**, instalarla en IceStudio, donde en **Ejemplos** donde siguiendo los ejemplos por orden veremos la teoría presentada aquí desde IceStudio y el **bloques** los  módulos de sumador completos creados.
+
+[**Colección Curso Semana2**](./A3_Colecciones/Semana2.zip)  
+
+# Sintáxis de Verilog
 
 * Verilog **distingue** entre **mayúsculas y minúsculas**.
 * Los comentarios de una línea de escriben con la doble barra **// comentario** 
