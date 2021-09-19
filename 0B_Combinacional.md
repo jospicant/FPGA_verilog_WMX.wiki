@@ -4,8 +4,10 @@
 * **Se definirán los puertos de entrada-salida** así como **el tipo** de señal que manejan.
 * Por defecto si no se define el tipo de señal, esta será del tipo **wire**
 
-
 ![01](./01_imagenes/0B_Combinacional/01.png)
+
+## Formas de describir un módulo.
+
 ![02](./01_imagenes/0B_Combinacional/02.png)
 ![03](./01_imagenes/0B_Combinacional/03.png)
 ![04](./01_imagenes/0B_Combinacional/04.png)
