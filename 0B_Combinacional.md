@@ -1,6 +1,14 @@
 
 ![01](./01_imagenes/0B_Combinacional/01.png)
-
+![01](./01_imagenes/0B_Combinacional/01.png)
+![01](./01_imagenes/0B_Combinacional/01.png)
+![01](./01_imagenes/0B_Combinacional/01.png)
+![01](./01_imagenes/0B_Combinacional/01.png)
+![01](./01_imagenes/0B_Combinacional/01.png)
+![01](./01_imagenes/0B_Combinacional/01.png)
+![01](./01_imagenes/0B_Combinacional/01.png)
+![01](./01_imagenes/0B_Combinacional/01.png)
+![01](./01_imagenes/0B_Combinacional/01.png)
 
 * Verilog **distingue** entre **mayúsculas y minúsculas**.
 * Los comentarios de una línea de escriben con la doble barra **// comentario** 
