@@ -47,6 +47,7 @@ endmodule
 
 ## Operadores
 
+### Operadores a nivel de bits:
 ~~~
 
     &   c = a & b;     // Operación AND de todos los bits
@@ -65,6 +66,20 @@ endmodule
    module Ca2( input [7:0] n, output [7:0] ca2);
       assign ca2 = ~n + 8'b0000_0001 ; // Ca2 = Ca1 + 1;
    endmodule
+~~~
+
+### Operadores relacionales.
+
+* Devuelven un **1** lógico si se cumple la condición
+
+~~~
+    <    a < b;       //¿Es a menor que b?
+    >    a > b;       //¿Es a mayor que b?
+    >=   a >= b;      //¿Es a mayor o igual que b?
+    <=   a <= b;      //¿Es a menor o igual que b?
+    ==   a == b;      //Devuelve 1 si a es igual que b
+    !=   a != b;      //Devuelve 1 si a es distinto de b
+
 ~~~
 
 
