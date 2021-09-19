@@ -1,14 +1,14 @@
 
 ![01](./01_imagenes/0B_Combinacional/01.png)
-![01](./01_imagenes/0B_Combinacional/01.png)
-![01](./01_imagenes/0B_Combinacional/01.png)
-![01](./01_imagenes/0B_Combinacional/01.png)
-![01](./01_imagenes/0B_Combinacional/01.png)
-![01](./01_imagenes/0B_Combinacional/01.png)
-![01](./01_imagenes/0B_Combinacional/01.png)
-![01](./01_imagenes/0B_Combinacional/01.png)
-![01](./01_imagenes/0B_Combinacional/01.png)
-![01](./01_imagenes/0B_Combinacional/01.png)
+![02](./01_imagenes/0B_Combinacional/02.png)
+![03](./01_imagenes/0B_Combinacional/03.png)
+![04](./01_imagenes/0B_Combinacional/04.png)
+![05](./01_imagenes/0B_Combinacional/05.png)
+![06](./01_imagenes/0B_Combinacional/06.png)
+![07](./01_imagenes/0B_Combinacional/07.png)
+![08](./01_imagenes/0B_Combinacional/08.png)
+![09](./01_imagenes/0B_Combinacional/09.png)
+![10](./01_imagenes/0B_Combinacional/10.png)
 
 * Verilog **distingue** entre **mayúsculas y minúsculas**.
 * Los comentarios de una línea de escriben con la doble barra **// comentario** 
