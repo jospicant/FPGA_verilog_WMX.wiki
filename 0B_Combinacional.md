@@ -1,5 +1,5 @@
 
-![01](./01_imagenes/OB_combinacional/01.png)
+![01](./01_imagenes/0B_Combinacional/01.png)
 
 
 * Verilog **distingue** entre **mayúsculas y minúsculas**.
