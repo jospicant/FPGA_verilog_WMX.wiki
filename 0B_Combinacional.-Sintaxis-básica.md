@@ -1,7 +1,11 @@
 
 * Verilog **distingue** entre **mayúsculas y minúsculas**.
 * Los comentarios de una línea de escriben con la doble barra **// comentario** 
-* Los comentarios de varias líneas con /* comentario...... */ 
+* Los comentarios de varias líneas con :
+   ~~~
+    /* comentario......
+       ................ */ 
+   ~~~ 
 * Los números se pueden expresar en varios formatos:  
 
   * **binario:** 8'b0010_1010  --> 8 bits **b** binario  y número 
