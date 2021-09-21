@@ -53,6 +53,10 @@
 
 # Sintáxis de Verilog
 
+* A la hora de crear un módulo hay varias formas de definir los puertos y tipo de señal, se pueden definir directamente al definir el nombre del módulo con todos sus parámetros o definir a posteriori.
+
+![parámetros_del_modulo](./01_imagenes/OB_Combinacional/11.png)
+
 * Verilog **distingue** entre **mayúsculas y minúsculas**.
 * Los comentarios de una línea de escriben con la doble barra **// comentario** 
 * Los comentarios de varias líneas con :
