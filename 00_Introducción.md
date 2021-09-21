@@ -1,15 +1,15 @@
 ### Presentamos un Resumen de links donde mostramos diversos recursos para poder examinar:
 
- [ **FPGAwars**](http://fpgawars.github.io/)
- [ **Comunidad FPGAWars**](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre)  
- [ **Telegram FPGA** ](https://t.me/FPGAwars)
- [ **Telegram Colotligth** ]               (https://t.me/colorlight_FPGA  )
- [ **VERSIONES ICESTUDIO**]                (https://github.com/FPGAwars/icestudio/releases/  )
- [ **VERSIONES WIP IceStudio**]             (   https://downloads.icestudio.io/)
- [ **Colecciones**]                        https://github.com/FPGAwars/iceK/wiki#normal-use-standard-installation    
- [ **Obijuan_Electronica Digital**]        https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki  
- [ **Obijuan verilog** ]                   https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki  
- [ **Cuadernos Técnicos** ]                https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki    
+ [ **FPGAwars**](http://fpgawars.github.io/)  
+ [ **Comunidad FPGAWars**](https://groups.google.com/g/fpga-wars-explorando-el-lado-libre)   
+ [ **Telegram FPGA** ](https://t.me/FPGAwars)  
+ [ **Telegram Colotligth** ](https://t.me/colorlight_FPGA  )  
+ [ **VERSIONES ICESTUDIO**](https://github.com/FPGAwars/icestudio/releases/  )  
+ [ **VERSIONES WIP IceStudio**](   https://downloads.icestudio.io/)  
+ [ **Colecciones**](https://github.com/FPGAwars/iceK/wiki#normal-use-standard-installation    )  
+ [ **Obijuan_Electronica Digital**](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki )  
+ [ **Obijuan verilog** ](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki  )  
+ [ **Cuadernos Técnicos** ](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki    )  
  [ **VideoBlogs**]                         https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-26:-Probando-el-analizador-l%C3%B3gico-compatible-Saleae-con-la-FPGA                    
  [ **WEB Serial** ]                        https://github.com/Obijuan/FPGA-WEB-Serial/wiki  
  [ **Github Culturilla** ]                 http://www.iearobotics.com/wiki/index.php?title=Tutorial:_Github_y_Freecad           
