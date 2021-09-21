@@ -76,5 +76,8 @@ Vamos ahora a mostrar la capacidad de **ScriptCommunicator** cuyo software es ba
 
 * Hemos visto la versatibilidad de **ScriptCommunicator** para procesar los datos recibidos por un puerto serie y poder así aprovechar dicho programa para debuguear los datos que corren por nuestra FPGA de una forma sencilla.
 
+* Los ejemplos aquí mostrados los podemos descargar de la colección siguiente:
+
+[**Colección Curso Semana3**](./A3_Colecciones/Semana3.zip)  
 
 
