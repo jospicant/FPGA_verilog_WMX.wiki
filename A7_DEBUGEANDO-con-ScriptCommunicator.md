@@ -63,7 +63,18 @@ Vamos ahora a mostrar la capacidad de **ScriptCommunicator** cuyo software es ba
 
 ![10](./01_imagenes/A7_scriptcom/10.png)  
 
+* Podemos ver un ejemplo donde se **convierte un número de 8bits en su complemento a 2** ( su número negativo) y usaremos ScriptCommunicator para **recibir datos con signo** ( en complemento a 2) 
 
+![11](./01_imagenes/A7_scriptcom/11.png)  
+
+* Configuramos ahora la recepción como un **número entero de 8 bits ( este se trata con signo)**.
+
+![12](./01_imagenes/A7_scriptcom/12.png) 
+
+* Podemos ver que el **Complemento a 2 del número 3** se corresponde con el **número negativo -3** 
+![13](./01_imagenes/A7_scriptcom/13.png)  
+
+* Hemos visto la versatibilidad de **ScriptCommunicator** para procesar los datos recibidos por un puerto serie y poder así aprovechar dicho programa para debuguear los datos que corren por nuestra FPGA de una forma sencilla.
 
 
 
