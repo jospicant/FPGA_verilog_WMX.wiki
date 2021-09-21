@@ -6,43 +6,43 @@ Vamos ahora a mostrar la capacidad de **ScriptCommunicator** cuyo software es ba
 
 * **Ejemplo1** enviamos el valor de un **contador de 8 bits** por el puerto serie 
 
-[!01](./01_imagenes/A7_scriptcom/01.png)
+![01](./01_imagenes/A7_scriptcom/01.png)
 
 * Configuramos el puerto correcto del puerto Serie (**COM_X asignado a la interface1 de la Alhambra II**).
 
-[!02](./01_imagenes/A7_scriptcom/02.png)
+![02](./01_imagenes/A7_scriptcom/02.png)
 
 * Como enviamos 8 bits sin signo, configuramos la recepción del dato como **uint8**
 
-[!03](./01_imagenes/A7_scriptcom/03.png)
+![03](./01_imagenes/A7_scriptcom/03.png)
 
 * Conectamos y vemos como recibimos los datos de la cuenta del contador por el puerto serie
 
-[!04](./01_imagenes/A7_scriptcom/04.png)
+![04](./01_imagenes/A7_scriptcom/04.png)
 
 * Hacemos lo mismo para un **contador ahora de 16 bits** 
 
-[!05](./01_imagenes/A7_scriptcom/05.png)
+![05](./01_imagenes/A7_scriptcom/05.png)
 
 * Ahora configuramos la recepción del dato del tipo **uint16** 16 bits sin signo y la recepción como **big-endian** esto en función si el primer byte que se recibe es el más significativo o el menos.
 
-[!06](./01_imagenes/A7_scriptcom/06.png)
+![06](./01_imagenes/A7_scriptcom/06.png)
 
 * Podemos ver el resultado de la cuenta:
 
-[!07](./01_imagenes/A7_scriptcom/07.png)
+![07](./01_imagenes/A7_scriptcom/07.png)
 
 * Ahora incrementamos a un contador de 32 bits:
 
-[!08](./01_imagenes/A7_scriptcom/08.png)
+![08](./01_imagenes/A7_scriptcom/08.png)
 
 * Definimos el dato recibido como **uint32** 32 bits sin signo:
 
-[!09](./01_imagenes/A7_scriptcom/09.png)
+![09](./01_imagenes/A7_scriptcom/09.png)
 
 * Observamos la cuenta que para 32 bits podría llegar a 2^32 -1:
 
-[!10](./01_imagenes/A7_scriptcom/10.png)
+![10](./01_imagenes/A7_scriptcom/10.png)
 
 
 
