@@ -105,6 +105,10 @@ endmodule
 
 ~~~
 
+* En **DigitalJS** obtendríamos:
+
+![31](./01_imagenes/0B_Combinacional/31.png)
+
 ## La sentencia always @(lista de sensibildad)
 
 * Tanto los bloques **always** como las sentencias de asignación **assign** se ejecutan todas de forma concurrente.
