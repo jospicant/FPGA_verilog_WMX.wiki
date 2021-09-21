@@ -53,6 +53,10 @@
 
 # Sintáxis de Verilog
 
+* A la hora de crear un módulo hay varias formas de definir los puertos y tipo de señal, se pueden definir directamente al definir el nombre del módulo con todos sus parámetros o definir a posteriori.
+
+![11](./01_imagenes/0B_Combinacional/11.png)
+
 * Verilog **distingue** entre **mayúsculas y minúsculas**.
 * Los comentarios de una línea de escriben con la doble barra **// comentario** 
 * Los comentarios de varias líneas con :
@@ -76,6 +80,15 @@ module numero_doce( output [3:0] out1, output [3:0] out2);
 endmodule
 
 ~~~
+
+* Podemos ver como creamos un valor constante de valor 33 en hexadecimal
+
+![16](./01_imagenes/0B_Combinacional/16.png)
+
+* Y como usamos dicho módulo (añadiendo como bloque ) en un ejemplo donde mostramos dicho valor por los leds de la Alhambra II.
+
+![17](./01_imagenes/0B_Combinacional/17.png)
+
 * Todas las sentencias **assign** se ejecutan de forma concurrente
 
 ~~~
@@ -243,6 +256,26 @@ endmodule
    endmodule
 
 ~~~
+
+* En IceStudio al crear un **bloque de código** se puede definir un campo de parámetros y estos a su vez decirle si es un **parámetro local ( localparam )** o **parámetro global (parameter)** el parámetro local está dentro del propio módulo y no se puede modificar y el parámetro global se puede modificar cambiando así la característica del módulo, podemos ver esto en las siguientes figuras:
+
+### Módulo con parámetro local configurado con valor 85 
+
+![12](./01_imagenes/0B_Combinacional/12.png)
+
+### Uso de dicho módulo con valor 85.
+
+![13](./01_imagenes/0B_Combinacional/13.png)
+
+### Módulo creado con un parámetro global cuyo valor se puede cambiar.
+ 
+![14](./01_imagenes/0B_Combinacional/14.png)
+
+### Uso del módulo con variable global
+
+![15](./01_imagenes/0B_Combinacional/15.png)
+
+
 
 
 
