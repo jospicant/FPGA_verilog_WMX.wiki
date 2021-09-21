@@ -1,6 +1,6 @@
 # El ScriptCommunicator, más flexible.
 
-[Script Communicator Descarga Windows](https://scriptcommunicator.software.informer.com/download/)
+[Script Communicator descarga para Windows](https://scriptcommunicator.software.informer.com/download/)
 
 Habíamos visto la posibilidad de **debuguear** enviando palabras de **8 bits** por un puerto Serie y con el propio plugin **SERIAL TERM** de IceStudio ver en ASCII lo que se enviaba por dicho puerto Serie.  
 
