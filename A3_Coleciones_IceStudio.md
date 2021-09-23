@@ -2,6 +2,6 @@ Adjuntamos enlaces para descargar algunas colecciones de IceStudio, si se quiere
 
 [**Colección Jedi master1**](./A3_Colecciones/Collection-Jedi-master1.zip)  
 [**Colección Curso Semana2**](./A3_Colecciones/Semana2.zip)  
- 
+[**Colección Curso Semana2**](./A3_Colecciones/Semana3.zip)  
 
 
