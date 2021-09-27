@@ -279,6 +279,8 @@ endmodule
 
 ![15](./01_imagenes/0B_Combinacional/15.png)
 
+[**Colección Curso Semana3**](./A3_Colecciones/Semana3.zip)  
+
 
 
 
