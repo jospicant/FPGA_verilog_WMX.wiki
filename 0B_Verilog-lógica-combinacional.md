@@ -281,7 +281,9 @@ endmodule
 
 [**Colección Curso Semana3**](./A3_Colecciones/Semana3.zip)  
 
+## Algunas notas de Verilog
 
+[Notas Verilog](https://github.com/jospicant/IceStudio/wiki/Notas-Verilog)
 
 
 
