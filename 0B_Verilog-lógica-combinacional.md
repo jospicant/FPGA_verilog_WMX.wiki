@@ -281,9 +281,13 @@ endmodule
 
 [**Colección Curso Semana3**](./A3_Colecciones/Semana3.zip)  
 
-## Algunas notas de Verilog
+## Algunas notas de Verilog (Extraido del Wiki de IceStudio )
+
+* Leer hasta llegar al **biestable RS**
 
 [Notas Verilog](https://github.com/jospicant/IceStudio/wiki/Notas-Verilog)
+
+
 
 
 
