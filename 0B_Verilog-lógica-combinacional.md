@@ -279,14 +279,17 @@ endmodule
 
 ![15](./01_imagenes/0B_Combinacional/15.png)
 
-[**Colección Curso Semana3**](./A3_Colecciones/Semana3.zip)  
+[**Colección Curso Semana3**](./A3_Colecciones/Semana3.zip)    
 
-## Algunas notas de Verilog (Extraido del Wiki de IceStudio )
+## Algunas notas de Verilog (Extraido del Wiki de IceStudio )  
 
-* Leer hasta llegar al **biestable RS**
+* Leer hasta llegar al **biestable RS**  
 
-[Notas Verilog](https://github.com/jospicant/IceStudio/wiki/Notas-Verilog)
+[Notas Verilog](https://github.com/jospicant/IceStudio/wiki/Notas-Verilog)  
 
+* Aquí se puede descargar la colección creada para explicar los temas de la **Semana4** siguiendo por orden los ejemplos ( cargada y selecciona la colección en Icestuido).  
+
+[**Colección Curso Semana4**](./A3_Colecciones/Semana4.zip) 
 
 
 
