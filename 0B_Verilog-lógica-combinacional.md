@@ -285,12 +285,6 @@ endmodule
 
 * Leer hasta llegar al **biestable RS**  
 
-[**Notas Verilog**](https://github.com/jospicant/IceStudio/wiki/Notas-Verilog)  
-
-* Aquí se puede descargar la colección creada para explicar los temas de la **Semana4** siguiendo por orden los ejemplos ( cargada y selecciona la colección en Icestuido).  
-
-[**Colección Curso Semana4**](./A3_Colecciones/Semana4.zip) 
-
 
 
 
