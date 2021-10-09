@@ -4,16 +4,26 @@
 
 [**Colección Curso Semana5**](./A3_Colecciones/Semana5.zip) 
 
-## Ejemplo1  
+## Ejemplo1. Parameter como constantes.
+
+* El uso de **parameter** para definir constantes.
+* Usamos las constantes creadas para realizar el multiplexor mediante la estructura **case...endcase**  
 
 ![a](./01_imagenes/Semana5/a.png)
 
-## Ejemplo2 
+## Ejemplo2. always@( posedge x ) 
+  
+* Añadimos un bloque **always** donde la lista de sensibilidad responde a un flanco positivo **posedge**, esto hará uso de **biestables**, en este caso se instanciará un **biestable D** que captura la salida del multiplexor.  
+  
+![b](./01_imagenes/Semana5/b.png)  
+  
+## Ejemplo3. Concatenación y replicado de señales/variables.  
 
-![b](./01_imagenes/Semana5/b.png)
-## Ejemplo3 
-![c](./01_imagenes/Semana5/c.png)
-## Ejemplo4 
+* Vemos en el ejemplo como podemos replicar y agrupar variables usando la concatenación **{..., ...,...}**  
+
+![c](./01_imagenes/Semana5/c.png)  
+    
+## Ejemplo4.
 ![d](./01_imagenes/Semana5/d.png)
 ## Ejemplo5 
 ![e](./01_imagenes/Semana5/e.png)
