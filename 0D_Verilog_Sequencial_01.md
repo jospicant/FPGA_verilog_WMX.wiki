@@ -74,15 +74,15 @@
 
 * Todas las combinaciones no son sintetizables, no tienen un biestable D adecuado que pueda instanciarse.  
 * Se ha conseguido sintetizar las combinaciones:    
-  *  always @(posedge clk, posedge reset)  
-  *  always @(negedge clk, posedge reset)  
+  *  **always @(posedge clk, posedge reset)**  
+  *  **always @(negedge clk, posedge reset)**  
 * Las siguientes combinaciones no se construyen:  
-  * always @(posedge clk, negedge reset)  
-  * always @(negedge clk, negedge reset)  
+  * **always @(posedge clk, negedge reset)**  
+  * **always @(negedge clk, negedge reset)**   
 
 * En el siguiente documento de lattice podemos ver las distintas instancias que existen:
  
-[Instancias](https://github.com/jospicant/FPGA_verilog_WMX/blob/main/00_Documentos/manuales/SBTICETechnologyLibrary201602_INSTANCIAR.pdf)
+* [Instancias_bloques_lattice](https://github.com/jospicant/FPGA_verilog_WMX/blob/main/00_Documentos/manuales/SBTICETechnologyLibrary201602_INSTANCIAR.pdf)  
   
 ![m](./01_imagenes/Semana5/m.png)
 
