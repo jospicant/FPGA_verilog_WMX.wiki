@@ -86,16 +86,33 @@
   
 ![m](./01_imagenes/Semana5/m.png)
 
-## Ejemplo14.
-![n](./01_imagenes/Semana5/n.png)
-## Ejemplo15 
-![o](./01_imagenes/Semana5/o.png)
-## Ejemplo16 
-![p](./01_imagenes/Semana5/p.png)
-## Ejemplo17
-![r](./01_imagenes/Semana5/r.png)
-## Ejemplo18 
-![s](./01_imagenes/Semana5/s.png)
-## Resumen. 
+## Ejemplo14. posedge - negedge en distintos always.  
+  
+* Podremos usar distintos procedimientos **always secuenciales** sin problemas ( con ciertas consideraciones que veremos).
+  
+![n](./01_imagenes/Semana5/n.png)  
+  
+## Ejemplo15. posedge - negedge en distintos always.   
+
+* Ejemplo con dos contadores donde uno reacciona por flanco positivo y otro por flanco negativo.  
+  
+![o](./01_imagenes/Semana5/o.png)  
+    
+## Ejemplo16.  Distintos always modificando las mismas variables.   
+  
+* Podemos crear distintos procedimientos always con respuestas a flancos distintos pero lo que no podremos ( si se podrá pero no funcionará como deseamos ) intentar modificar una misma variable desde distintos always. Si hacemos esto, parece que solo funcionará el primer bloque always que modifica las variables compartidas por otros always. 
+  
+![p](./01_imagenes/Semana5/p.png)  
+  
+## Ejemplo17. Múltiples always con variables distintas. 
+  
+![r](./01_imagenes/Semana5/r.png)  
+  
+## Ejemplo18. Todas las variables modificables en un mismo always.
+  
+* Para no crear conflictos, cuando tengo una misma variable que se intenta modificar desde distintos always, se deben agrupar los always para que la variable solo se modifique desde el mismo procedimiento always.  
+  
+![s](./01_imagenes/Semana5/s.png)  
+    
 ![t](./01_imagenes/Semana5/t.png)
  
