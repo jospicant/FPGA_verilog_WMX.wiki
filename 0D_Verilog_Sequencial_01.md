@@ -39,11 +39,9 @@
 ![o](./01_imagenes/Semana5/o.png)
 ## Ejemplo16 
 ![p](./01_imagenes/Semana5/p.png)
-## Ejemplo17 
-![q](./01_imagenes/Semana5/q.png)
-## Ejemplo18 
+## Ejemplo17
 ![r](./01_imagenes/Semana5/r.png)
-## Ejemplo19 
+## Ejemplo18 
 ![s](./01_imagenes/Semana5/s.png)
 ## Resumen. 
 ![t](./01_imagenes/Semana5/t.png)
