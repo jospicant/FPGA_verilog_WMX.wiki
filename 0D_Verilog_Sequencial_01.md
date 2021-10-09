@@ -66,12 +66,27 @@
   
 ## Ejemplo12. Posedge-negedge.  
   
-* Cuando en la lista de sensibilidad se incluyen respuestas a flanco positivo/negativo a la vez, el sistema verifica correctamente pero puede que no se pueda sintetizar al no poder encontrar un elemento a instanciar ( biestable ) que cumpla con ambas características, es más aconsejable que respondan al mismo tipo de flanco.
+* Cuando en la **lista de sensibilidad** se incluyen **respuestas a flanco positivo/negativo a la vez**, el sistema verifica correctamente pero **puede que no se pueda sintetizar** al no poder encontrar un **elemento a instanciar ( biestable )** que cumpla con ambas características, es más aconsejable que respondan al mismo tipo de flanco.
  
-![l](./01_imagenes/Semana5/l.png)
-## Ejemplo13
+![l](./01_imagenes/Semana5/l.png)  
+  
+## Ejemplo13. negedge-posedge.
+
+* Todas las combinaciones no son sintetizables, no tienen un biestable D adecuado que pueda instanciarse.  
+* Se ha conseguido sintetizar las combinaciones:    
+  *  always @(posedge clk, posedge reset)  
+  *  always @(negedge clk, posedge reset)  
+* Las siguientes combinaciones no se construyen:  
+  * always @(posedge clk, negedge reset)  
+  * always @(negedge clk, negedge reset)  
+
+* En el siguiente documento de lattice podemos ver las distintas instancias que existen:
+ 
+[Instancias](https://github.com/jospicant/FPGA_verilog_WMX/blob/main/00_Documentos/manuales/SBTICETechnologyLibrary201602_INSTANCIAR.pdf)
+  
 ![m](./01_imagenes/Semana5/m.png)
-## Ejemplo14 
+
+## Ejemplo14.
 ![n](./01_imagenes/Semana5/n.png)
 ## Ejemplo15 
 ![o](./01_imagenes/Semana5/o.png)
