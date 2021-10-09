@@ -285,6 +285,7 @@ endmodule
 
 * Leer hasta llegar al **biestable RS**  
 
+[**Notas Verilog**](https://github.com/jospicant/IceStudio/wiki/Notas-Verilog) 
 
 
 
