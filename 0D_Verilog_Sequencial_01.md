@@ -50,15 +50,24 @@
   
 ![g](./01_imagenes/Semana5/g.png)  
   
-## Ejemplo8. 
-![h](./01_imagenes/Semana5/h.png)
-## Ejemplo9 
-![i](./01_imagenes/Semana5/i.png)
-## Ejemplo10 
-![j](./01_imagenes/Semana5/j.png)
-## Ejemplo11 
-![k](./01_imagenes/Semana5/k.png)
-## Ejemplo12 
+## Ejemplo8. Bloqueante-Asíncrono.  
+  
+* Para introducir una respuesta **asíncrona** que reaccione de inmediato, la señal **asíncrona** se deben introducir en la lista de sensibilidad que reaccione ante un flanco positivo/negativo **(posedge/negedge)**.  
+
+![h](./01_imagenes/Semana5/h.png)  
+  
+## Ejemplo9. No bloqueante-Síncrono.  
+  
+![i](./01_imagenes/Semana5/i.png)  
+  
+## Ejemplo10. No bloqueante-Asíncrono. 
+  
+![j](./01_imagenes/Semana5/j.png)  
+  
+## Ejemplo12. Posedge-negedge.  
+  
+* Cuando en la lista de sensibilidad se incluyen respuestas a flanco positivo/negativo a la vez, el sistema verifica correctamente pero puede que no se pueda sintetizar al no poder encontrar un elemento a instanciar ( biestable ) que cumpla con ambas características, es más aconsejable que respondan al mismo tipo de flanco.
+ 
 ![l](./01_imagenes/Semana5/l.png)
 ## Ejemplo13
 ![m](./01_imagenes/Semana5/m.png)
