@@ -26,21 +26,23 @@
 
 ![02](./01_imagenes/Semana4/02.png)  
 
-## Ejemplo3. 
+## Ejemplo3. Integers
 
+* Los **números enteros** se tratan como números con **signo de 32 bits** (Se adaptan a números con menos bits )
 * Las variables que no son definidas como **signed**, no se tratarán como tal ( no se harán extensiones de signo).
+* todas las variables que forman parte de las operaciones con signo deben estar definidas como variables con signo si no queremos arrastrar un error.
 
 ![03](./01_imagenes/Semana4/03.png)  
 
-## Ejemplo4. Integers
+## Ejemplo4. reg signed.
 
-* Los **números enteros** se tratan como números con **signo de 32 bits** (Se adaptan a números con menos bits )
+* Podemos definir una variable concreta como **signed** para que verilog las trate con signo.
 
 ![04](./01_imagenes/Semana4/04.png)  
 
-## Ejemplo5. reg signed.
+## Ejemplo5. 
 
-* Podemos definir una variable concreta como **signed** para que verilog las trate con signo.
+
 
 ![05](./01_imagenes/Semana4/05.png)  
 
