@@ -10,7 +10,7 @@
 
 ## Ejemplo1 
 
-![01](./01_imagenes/01.png)
+![01](./01_imagenes/Semana4/01.png)
 
 ![01](./02_videos/Semana4/01.gif)
 
