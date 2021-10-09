@@ -6,7 +6,7 @@
 
 # Manejando variables/señales CON SIGNO.
 
-* Vamos a mostrar algunos ejemplos de como trabajar con variables/señales para que tenga en cuenta el signo, cuando se trabaja con signo, el bit MSB indica el signo **( 1 signo negativo y se opera en complemento a 2,  0 - positivo )**
+* Vamos a mostrar algunos ejemplos de como trabajar con variables/señales para que tenga en cuenta el signo, cuando se trabaja con signo, el bit MSB indica el signo **( 1 -signo negativo ,  0 - positivo )** los números negativos trabajan en **complemento a 2**.
 
 ## Ejemplo1 
 
