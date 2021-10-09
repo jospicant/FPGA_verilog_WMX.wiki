@@ -23,15 +23,33 @@
 
 ![c](./01_imagenes/Semana5/c.png)  
     
-## Ejemplo4.
-![d](./01_imagenes/Semana5/d.png)
-## Ejemplo5 
-![e](./01_imagenes/Semana5/e.png)
-## Ejemplo6 
-![f](./01_imagenes/Semana5/f.png)
-## Ejemplo7 
-![g](./01_imagenes/Semana5/g.png)
-## Ejemplo8 
+## Ejemplo4. Asiganciones bloqueantes x = y.  
+
+* Las asignaciones que se realizan dentro de un bloque **always secuencial** ( la lista de sensibilidad estará formada por alguna respuesta a flanco positivo **posedge** o negativo **negedge**) pueden ser de dos tipos **bloqueante x = y** y **no bloqueante x <=y**, la asignación **boqueante** se puede comparar a un lenguaje de  programación donde las órdenes van una detrás de otra, por lo que el orden de las isntrucciones importarán.
+
+![d](./01_imagenes/Semana5/d.png)  
+  
+## Ejemplo5. Asignaciones no bloqueantes x <= y.  
+   
+* En una asignación no bloqueante, una asignación no bloquea a la otra, el orden no importa.
+* Se procesarán todas las acciones que hayan a la derecha (RHS) de la asignación  <= y luego se asignarán todas a la vez a la izquierda (LHS).  
+* Si tenemos una asignación como **y <= (a+b)** y **x <= (c+a)** primeramente se realizarán las operaciones de suma que hay a la derecha de la asignación **<=** y todas a la vez se asignarían a  ** y, x **.  
+
+![e](./01_imagenes/Semana5/e.png)  
+  
+## Ejemplo6. Intercambio de variables por método bloqueante.  
+  
+* Si quisiéramos intercambiar dos señales en un bloque **always secuencial** usando asignaciones bloqueantes, tendremos que usan **variables temporales**.
+  
+![f](./01_imagenes/Semana5/f.png)  
+  
+## Ejemplo7. Señales con respuesta SÍNCRONA.  
+  
+* dentro de un procedimiento **always secuencial** podemos incluir respuestas ante señales que actúan de forma **síncrona**, para que estas acciones síncronas respondan a tiempo y no sean ignoradas, las señales deben estar **sincronizadas** con el reloj del sistema.  
+  
+![g](./01_imagenes/Semana5/g.png)  
+  
+## Ejemplo8. 
 ![h](./01_imagenes/Semana5/h.png)
 ## Ejemplo9 
 ![i](./01_imagenes/Semana5/i.png)
