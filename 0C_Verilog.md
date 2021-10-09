@@ -8,5 +8,9 @@
 
 * Vamos a mostrar algunos ejemplos de como trabajar con variables/señales para que tenga en cuenta el signo, cuando se trabaja con signo, el bit MSB indica el signo **( 1 signo negativo y se opera en complemento a 2,  0 - positivo )**
 
+## Ejemplo1 
+
+![01](./01_imagenes/01.png)
+
 ![01](./02_videos/Semana4/01.gif)
 
