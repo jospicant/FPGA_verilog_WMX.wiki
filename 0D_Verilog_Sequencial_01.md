@@ -45,7 +45,8 @@
   
 ## Ejemplo7. Señales con respuesta SÍNCRONA.  
   
-* dentro de un procedimiento **always secuencial** podemos incluir respuestas ante señales que actúan de forma **síncrona**, para que estas acciones síncronas respondan a tiempo y no sean ignoradas, las señales deben estar **sincronizadas** con el reloj del sistema.  
+* dentro de un procedimiento **always secuencial** podemos incluir respuestas ante señales que actúan de forma **síncrona**, para que estas acciones síncronas respondan a tiempo y no sean ignoradas, las señales deben estar **sincronizadas** con el reloj del sistema. 
+* Veremos como realizar la **sincronización de señales** que en principio son asíncronas con respecto al reloj del sistema, pero básicamente la sincronización se realiza **añadiendo dos biestables D en serie** de forma q la respuesta asíncrona se sincroniza con el reloj.
   
 ![g](./01_imagenes/Semana5/g.png)  
   
