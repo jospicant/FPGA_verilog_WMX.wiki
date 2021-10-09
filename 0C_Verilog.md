@@ -17,4 +17,4 @@
 
 * usamos **Scriptcomunicator** para capturar el dato enviado por el puerto serie, definimos la captura como **int8** para que trate la captura como un número con signo, o **uint8** si quisieramos tratarlo sin signo.  
 
- 
+ ![01](./01_videos/Semana4/01.gif)  
