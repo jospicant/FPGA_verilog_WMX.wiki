@@ -7,10 +7,12 @@
  [ **VERSIONES ICESTUDIO**](                         https://github.com/FPGAwars/icestudio/releases/  )  
  [ **VERSIONES WIP IceStudio**](                     https://downloads.icestudio.io/)  
  [ **Colecciones**](                                 https://github.com/FPGAwars/iceK/wiki#normal-use-standard-installation    )  
+ ---
  [ **Obijuan_Electronica Digital**](                 https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki )  
  [ **Obijuan verilog** ](                            https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki  )  
  [ **Cuadernos Técnicos** ](                         https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki    )  
  [ **VideoBlogs**](                                  https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-26:-Probando-el-analizador-l%C3%B3gico-compatible-Saleae-con-la-FPGA )                   
+---
  [ **WEB Serial** ](                                 https://github.com/Obijuan/FPGA-WEB-Serial/wiki  )
  [ **Github Culturilla** ](                          http://www.iearobotics.com/wiki/index.php?title=Tutorial:_Github_y_Freecad )  
  [ **Colección JEDI** ](                             https://github.com/Obijuan/Academia-Jedi-Hw  )  
