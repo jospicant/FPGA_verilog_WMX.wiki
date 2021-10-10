@@ -14,7 +14,7 @@
  [ **Obijuan_Electronica Digital**](                 https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki )  
  [ **Obijuan verilog** ](                            https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki  )  
  [ **Cuadernos Técnicos** ](                         https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki    )  
- [ **VideoBlogs**](                                  https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-26:-Probando-el-analizador-l%C3%B3gico-compatible-Saleae-con-la-FPGA ) 
+ [ **VideoBlogs**](                                  https://github.com/Obijuan/videoblog/wiki/Cap%C3%ADtulo-26:-Probando-el-analizador-l%C3%B3gico-compatible-Saleae-con-la-FPGA )   
  [ **Colección JEDI** ](                             https://github.com/Obijuan/Academia-Jedi-Hw  )  
  [**Colección JEDI última**](                        https://github.com/FPGAwars/Collection-Jedi                                        )  
  [ **PCBPrints**](                                   https://github.com/PCBPrints/PCbPrints     )                                       
