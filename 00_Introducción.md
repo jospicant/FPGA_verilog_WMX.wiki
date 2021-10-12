@@ -45,7 +45,11 @@
   [ **Nptel Universidades Índias** ]( https://nptel.ac.in/courses/106/105/106105165/  )  
   [ **Digital LOGIC RTL & Verilog  Interview Questions** ](  http://www.verilogcode.com/  )  
   [ **Verilog By Example  Blaine C.Readler** ]( https://www.amazon.es/dp/0983497303?tag=amz-mkt-chr-es-21&ascsubtag=1ba00-01000-org00-win10-other-nomod-es000-pcomp-feature-pcomp-feature-pcomp-wm-11&ref=aa_pcomp_xcta1_xim1  )  
-  [ **Advanced Digital Design with the verilog HDL**](  https://www.amazon.es/Advanced-Digital-Design-Verilog-Hdl/dp/933258446X  )  
+  [ **Advanced Digital Design with the verilog HDL**](  https://www.amazon.es/Advanced-Digital-Design-Verilog-Hdl/dp/933258446X  ) 
+
+## Otros
+
+[**Juegos con FPGAs**](https://github.com/douggilliland/FPGA_Games)
 
 ## Introducción desde fichero de IceStudio  
 
