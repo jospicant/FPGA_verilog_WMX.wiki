@@ -1,5 +1,6 @@
 Adjuntamos enlaces para descargar algunas colecciones de IceStudio, si se quiere la última collección sería recomendable acudir a las páginas principales donde se encuentran las colecciones.
 
+[**Coleccion IceInput Obijuan**](./A3_Colecciones/iceInputs-0.1.1.zip)  
 [**Colección Jedi master1**](./A3_Colecciones/Collection-Jedi-master1.zip)  
 [**Colección Curso Semana2**](./A3_Colecciones/Semana2.zip)   
 [**Colección Curso Semana3**](./A3_Colecciones/Semana3.zip)   
