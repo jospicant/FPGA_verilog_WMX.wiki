@@ -5,5 +5,6 @@ Adjuntamos enlaces para descargar algunas colecciones de IceStudio, si se quiere
 [**Colección Curso Semana2**](./A3_Colecciones/Semana2.zip)   
 [**Colección Curso Semana3**](./A3_Colecciones/Semana3.zip)   
 [**Colección Curso Semana4**](./A3_Colecciones/Semana4.zip)     
-[**Colección Curso Semana5**](./A3_Colecciones/Semana5.zip)   
+[**Colección Curso Semana5**](./A3_Colecciones/Semana5.zip)     
+[**Colección Curso Semana6**](./A3_Colecciones/Semana6.zip)     
 
