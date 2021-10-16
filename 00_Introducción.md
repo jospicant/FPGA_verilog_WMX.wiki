@@ -9,7 +9,8 @@
  [ **VERSIONES WIP IceStudio**](                     https://downloads.icestudio.io/)  
  [ **Colecciones**](                                 https://github.com/FPGAwars/iceK/wiki#normal-use-standard-installation    )  
  [ **Collecciones Icestudio** ](              https://github.com/FPGAwars/icestudio-collections        )                      
- [ **Collección genérica** ](              https://github.com/FPGAwars/collection-generic    )
+ [ **Collección genérica** ](              https://github.com/FPGAwars/collection-generic    )  
+ [ **Colección Icechip**](https://github.com/TimRudy/ice-chips-verilog/releases/tag/v0.9.0)  
  ---
  [ **Obijuan_Electronica Digital**](                 https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki )  
  [ **Obijuan verilog** ](                            https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki  )  
