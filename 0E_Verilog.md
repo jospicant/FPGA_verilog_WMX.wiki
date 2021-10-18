@@ -30,11 +30,15 @@
 * Podemos ver distintos módulos que se pueden instanciar en lattice en el siguiente enlace:
  [SB lattice](https://github.com/jospicant/FPGA_verilog_WMX/blob/main/00_Documentos/manuales/SBTICETechnologyLibrary201602_INSTANCIAR.pdf)  
 
+![04](./01_imagenes/Semana6/04.png)  
 
-![04](./01_imagenes/Semana6/04.png)
-![06](./01_imagenes/Semana6/06.png)
+## Flanco de subida  
+* Aprovechando la virtud del biestable D para recordar el dato que tenía anteriormente y poder compararlo con el que tiene actualmente, osea, comparando lo que tiene a la salida y a la entrada del biestable D podemos saber si se ha producido un flanco de subida ya que sí antes ( un ciclo de reloj antes) había un 0 y ahora en el momento actual hay un 1, es pq se ha producido un flanco de subida.
+* Podemos crear un tic de duración el periodo del reloj cuando se de la condición indicada mediante la asignación **assign** y el circuito combinacional adecuado, en este caso si se cumple  in=1 y salida=0  => que equivale a una AND de in y Q negada.  
+
 ![07](./01_imagenes/Semana6/07.png)
 ![07a](./01_imagenes/Semana6/07a.png)
+![06](./01_imagenes/Semana6/06.png)
 ![07b](./01_imagenes/Semana6/07b.png)
 ![08](./01_imagenes/Semana6/08.png)
 ![09](./01_imagenes/Semana6/09.png)
