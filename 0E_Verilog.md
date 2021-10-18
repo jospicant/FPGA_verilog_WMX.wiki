@@ -36,12 +36,35 @@
 * Aprovechando la virtud del biestable D para recordar el dato que tenía anteriormente y poder compararlo con el que tiene actualmente, osea, comparando lo que tiene a la salida y a la entrada del biestable D podemos saber si se ha producido un flanco de subida ya que sí antes ( un ciclo de reloj antes) había un 0 y ahora en el momento actual hay un 1, es pq se ha producido un flanco de subida.
 * Podemos crear un tic de duración el periodo del reloj cuando se de la condición indicada mediante la asignación **assign** y el circuito combinacional adecuado, en este caso si se cumple  in=1 y salida=0  => que equivale a una AND de in y Q negada.  
 
-![07](./01_imagenes/Semana6/07.png)
-![07a](./01_imagenes/Semana6/07a.png)
+![07](./01_imagenes/Semana6/07.png)  
+
+* Podemos verlo gráficamente como:  
+
+![07a](./01_imagenes/Semana6/07a.png)  
+
+## Flanco de bajada.  
+* Podemos de igual forma crear un tic de duración el ancho del periodo del reloj cuando se produzca un flanco de bajada.
+* Cuando a la salida del biestable tengamos un 1 y  a la entrada un 0 será porque ha habido un flanco de bajada.  
+
 ![06](./01_imagenes/Semana6/06.png)
-![07b](./01_imagenes/Semana6/07b.png)
-![08](./01_imagenes/Semana6/08.png)
-![09](./01_imagenes/Semana6/09.png)
+
+## Detección por cambio (flanco de subida o de bajada )
+
+* De igual forma usando una or exclusiva podemos detectar cambio por flanco de subida o bajada sin especificar cual, solo que ha habido cambio.  
+* podemos verlo más gráficamente en la siguiente figura 
+
+![07b](./01_imagenes/Semana6/07b.png)    
+
+* O usando la descripción en verilog.  
+
+![08](./01_imagenes/Semana6/08.png)  
+
+* Podríamos crear un módulo que incluyese todas las detecciones por flanco/cambio posibles.  
+
+![09](./01_imagenes/Semana6/09.png)  
+
+# Entrada de PULL-UP  
+
 ![10](./01_imagenes/Semana6/10.png)
 ![11](./01_imagenes/Semana6/11.png)
 ![12](./01_imagenes/Semana6/12.png)
