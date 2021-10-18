@@ -27,7 +27,8 @@
 
 * Cuando se intenta sintetizar una descripción realizada en verilog, se busca una correlación con las librerías de los componentes que se soportan y si no se encuentra un componente con el cual relacionar nuestra descripción verilog, la síntesis no será correcta y no se podrá realizar o el comportamiento será incorrecto.  
 * Cuando en un procedimiento **@always** estamos introduciendo una **señal asíncrona** en la lista de sensibilidad, esta tiene que **ser congruente con la acción a tomar** cuando ocurra dicha señal asíncrona o se sintetizará, por ejemplo si la señal asíncrona se produce cuando aparece un flanco de bajada de la señal **rst_n**, la condición buscada dentro if() no puede ser  if(rst) ya que si lo que la disparó fue el flanco de bajada, se supone que la señal asíncrona ahora debe estar a 0 no a 1 (sería incongruente) por lo que si la acción a realizar fuera if(rst_n) haz X,  esta al ser incongruente no se sintetizaría, daría un error ya que no se podría encontrar un bloque a sintetizar que hiciese esta incongruencia. 
-* Podemos ver distintos módulos que se pueden instanciar en lattice en el siguiente enlace [SB lattice]https://github.com/jospicant/FPGA_verilog_WMX/blob/main/00_Documentos/manuales/SBTICETechnologyLibrary201602_INSTANCIAR.pdf)  
+* Podemos ver distintos módulos que se pueden instanciar en lattice en el siguiente enlace:
+ [SB lattice](https://github.com/jospicant/FPGA_verilog_WMX/blob/main/00_Documentos/manuales/SBTICETechnologyLibrary201602_INSTANCIAR.pdf)  
 
 
 ![04](./01_imagenes/Semana6/04.png)
