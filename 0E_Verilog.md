@@ -65,16 +65,41 @@
 
 # Entrada de PULL-UP  
 
-![10](./01_imagenes/Semana6/10.png)
-![11](./01_imagenes/Semana6/11.png)
-![12](./01_imagenes/Semana6/12.png)
-![12_SB_IO](./01_imagenes/Semana6/12_SB_IO.png)
-![13](./01_imagenes/Semana6/13.png)
+* Podemos configurar las entradas con resistencias de PULL-UP creando así un módulo que contenga dicha resistencia de PULL-UP, quedando un módulo de entrada como el de la figura siguiente:
+
+![10](./01_imagenes/Semana6/10.png)  
+
+* Para crear dicho módulo, se debe usar las instancias propias de lattice que hacen referencia al bloque SB_IO, en el ejemplo siguiente vemos como instanciar el módulo SB_IO con los parámetros correctos y configuraciones necesarias para crear una resistencia PULL-UP **en un pin físico de entrada concreto**.  
+
+![11](./01_imagenes/Semana6/11.png)  
+
+* Deberíamos ir a datasheet de la FPGA usada para ver como se debe instanciar/configurar el módlo SB_IO. en las dos figuras siguientes tenemos parte de la información necesaria para ello:  
+
+ 
+![12](./01_imagenes/Semana6/12.png)  
+![12_SB_IO](./01_imagenes/Semana6/12_SB_IO.png)  
+
+## Duplicando hardware con el uso de "generate... endgenerate"
+
+* Una vez conseguido crear un módulo con un pin con resistencia de PULL-UP, podemos crear por ejemplo un módulo para 8  pines con resistencia de PULL-UP, esto se puede crear de una forma fácil usando **genetare ... endgenerate** en verilog para lo cual tendremos que definir una **variable del tipo  genvar ( ejemplo: genvar i ) ** que será usada en un for para hacer la duplicación de X i veces de un módulo donde solo se cambia el valor de i, podemos ver el ejemplo en las 2 imágenes siguientes:  
+
+![13](./01_imagenes/Semana6/13.png)  
 ![13a](./01_imagenes/Semana6/13a.png)
-![13b](./01_imagenes/Semana6/13b.png)
-![13c](./01_imagenes/Semana6/13c.png)
-![14](./01_imagenes/Semana6/14.png)
-![14a](./01_imagenes/Semana6/14a.png)
+
+* Otra forma, fácil de hacer si el número de módulos a repetir es bajo, es duplicar y enlazar gráficamente los módulos, haciendo por ejemplo un módulo de 4 entradas uniendo 4 de 1 pin y luego crear el de 8 uniendo 2 de 4, lo podemos ver en las 2 figuras siguientes:  
+
+![13b](./01_imagenes/Semana6/13b.png)  
+![13c](./01_imagenes/Semana6/13c.png)  
+
+* Podemos ver una buena documentación complementaria del uso de **Entradas y Pulsadores** del Github de nuestro gran **Obijuan** expuestos a continuación.  
+
+[Entradas y Pulsadores Obijuan](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-3-error-no-wire-found-for-port-package_pin)    
+[Video Sincronización](https://www.youtube.com/watch?v=lTEmB7vP8WI&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=48)  
+
+* Podemos ver la colección **IceInputs** con interesantes módulos  
+
+![14a](./01_imagenes/Semana6/14a.png)  
+
 ![15](./01_imagenes/Semana6/15.png)
 ![15a](./01_imagenes/Semana6/15a.png)
 ![15b](./01_imagenes/Semana6/15b.png)
