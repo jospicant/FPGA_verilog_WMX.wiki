@@ -91,20 +91,25 @@
 ![13b](./01_imagenes/Semana6/13b.png)  
 ![13c](./01_imagenes/Semana6/13c.png)  
 
-* Podemos ver una buena documentación complementaria del uso de **Entradas y Pulsadores** del Github de nuestro gran **Obijuan** expuestos a continuación.  
+* Podemos ver una buena documentación complementaria del uso de **Entradas y Pulsadores** del Github de nuestro gran **Obijuan** expuestos a continuación, con enlace al vídeo explicativo sobre la sincronización de señales asíncronas que deben sincronizarse con el reloj del sistema. 
 
 [Entradas y Pulsadores Obijuan](https://github.com/Obijuan/Cuadernos-tecnicos-FPGAs-libres/wiki/CT.10:-Entradas-y-pulsadores#ejemplo-3-error-no-wire-found-for-port-package_pin)    
 [Video Sincronización](https://www.youtube.com/watch?v=lTEmB7vP8WI&list=PLmnz0JqIMEzVo7w2pv6Q04QgRaBTkqR30&index=48)  
 
 * Podemos ver la colección **IceInputs** con interesantes módulos  
-
 ![14a](./01_imagenes/Semana6/14a.png)  
+* Dentro de la colección podemos ver un módulo sincronizador, encargado de recoger una señal que entra de forma asíncrona y se sincroniza ( se engancha al ritmo del reloj del sistema ) con el reloj del sistema. 
+* Esta sincronización no es más que el uso de dos biestables en serie, esto lo podemos realizar mediante código de verilog  o uniendo 2 biestables D de las librerías creadas en FPGAwars o propias.  
+ 
+![15](./01_imagenes/Semana6/15.png)  
+![15a](./01_imagenes/Semana6/15a.png)  
+![15b](./01_imagenes/Semana6/15b.png)  
 
-![15](./01_imagenes/Semana6/15.png)
-![15a](./01_imagenes/Semana6/15a.png)
-![15b](./01_imagenes/Semana6/15b.png)
-![16](./01_imagenes/Semana6/16.png)
-![16a](./01_imagenes/Semana6/16a.png)
+* Otro módulo imprescindible en la entrada de datos desde el mundo exterior, será el módulo **antirebotes**, módulo necesario si se emplean entradas de las señales de tipo mecánico, las cuales producirán micropulsos que deben ser filtrados y corregidos por antirebote.  
+* Podemos ver el módulo de una de las librerias de  FPGAWars y el esquema de su funcionamiento  en las siguientes figuras
+![16](./01_imagenes/Semana6/16.png)   
+![16a](./01_imagenes/Semana6/16a.png)  
+
 ![17](./01_imagenes/Semana6/17.png)
 ![18](./01_imagenes/Semana6/18.png)
 ![19](./01_imagenes/Semana6/19.png)
