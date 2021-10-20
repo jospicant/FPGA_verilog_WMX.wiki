@@ -19,7 +19,7 @@
 
 # Biestable de doble ratio DDR 
 
-* En la lista de **sensibilidad de un procedimiento @always** no podemos tener una misma señal que reaccione a un flanco de subida y a la vez a un flanco de bajada ya que cuando se sintetiza un biestable, este solo puede reaccionar a un flanco de subida o de bajada.  
+* En la lista de **sensibilidad de un procedimiento @always** no podemos tener una misma señal que reaccione a un flanco de subida y a la vez a un flanco de bajada **( always @(posedge clk or negedge clk)  )** ya que cuando se sintetiza un biestable, este solo puede reaccionar a un flanco de subida o de bajada.  
 * Una forma de crear un biestable que reaccione tanto a un flanco de subida como de bajada podría ser crear un biestable D de doble ratio DDR tomando dos bloques @always distintos como vemos en la siguiente figura.  
  
 ![03](./01_imagenes/Semana6/03.png)  
