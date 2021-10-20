@@ -73,7 +73,7 @@
 
 ![11](./01_imagenes/Semana6/11.png)  
 
-* Deberíamos ir a datasheet de la FPGA usada para ver como se debe instanciar/configurar el módlo SB_IO. en las dos figuras siguientes tenemos parte de la información necesaria para ello:  
+* Deberíamos ir al datasheet de la FPGA usada para ver como se debe instanciar/configurar el módulo SB_IO. en las dos figuras siguientes tenemos parte de la información necesaria para ello:  
 
  
 ![12](./01_imagenes/Semana6/12.png)  
@@ -81,7 +81,7 @@
 
 ## Duplicando hardware con el uso de "generate... endgenerate"
 
-* Una vez conseguido crear un módulo con un pin con resistencia de PULL-UP, podemos crear por ejemplo un módulo para 8  pines con resistencia de PULL-UP, esto se puede crear de una forma fácil usando **genetare ... endgenerate** en verilog para lo cual tendremos que definir una **variable del tipo  genvar ( ejemplo: genvar i ) ** que será usada en un for para hacer la duplicación de X i veces de un módulo donde solo se cambia el valor de i, podemos ver el ejemplo en las 2 imágenes siguientes:  
+* Una vez conseguido crear un módulo con un pin con resistencia de PULL-UP, podemos crear por ejemplo un módulo para 8  pines con resistencia de PULL-UP, esto se puede crear de una forma fácil usando **genetare ... endgenerate** en verilog para lo cual tendremos que definir una **variable del tipo  genvar ( ejemplo: genvar i )** que será usada en un for para hacer la duplicación de X i veces de un módulo donde solo se cambia el valor de i, podemos ver el ejemplo en las 2 imágenes siguientes:  
 
 ![13](./01_imagenes/Semana6/13.png)  
 ![13a](./01_imagenes/Semana6/13a.png)
