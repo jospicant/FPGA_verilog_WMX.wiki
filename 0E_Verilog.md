@@ -26,14 +26,14 @@
 ![03a](./01_imagenes/Semana6/03a.png)  
 
 * Cuando se intenta sintetizar una descripción realizada en verilog, se busca una correlación con las librerías de los componentes que se soportan y si no se encuentra un componente con el cual relacionar nuestra descripción verilog, la síntesis no será correcta y no se podrá realizar o el comportamiento será incorrecto.  
-* Cuando en un procedimiento **@always** estamos introduciendo una **señal asíncrona** en la lista de sensibilidad, esta tiene que **ser congruente con la acción a tomar** cuando ocurra dicha señal asíncrona o se sintetizará, por ejemplo si la señal asíncrona se produce cuando aparece un flanco de bajada de la señal **rst_n**, la condición buscada dentro if() no puede ser  if(rst) ya que si lo que la disparó fue el flanco de bajada, se supone que la señal asíncrona ahora debe estar a 0 no a 1 (sería incongruente) por lo que si la acción a realizar fuera if(rst_n) haz X,  esta al ser incongruente no se sintetizaría, daría un error ya que no se podría encontrar un bloque a sintetizar que hiciese esta incongruencia. 
+* Cuando en un procedimiento **@always** estamos introduciendo una **señal asíncrona** en la lista de sensibilidad, esta tiene que **ser congruente con la acción a tomar** cuando ocurra dicha señal asíncrona o no se sintetizará, por ejemplo si la **señal asíncrona** se produce cuando aparece un **flanco de bajada** de la señal **rst_n**, la condición buscada dentro if() **no puede ser  if(rst)** ya que si lo que la disparó fue el flanco de bajada, se supone que la señal asíncrona ahora debe estar a 0 no a 1 (sería incongruente) por lo que si la acción a realizar fuera if(rst_n) haz X,  esta al ser incongruente no se sintetizaría, daría un error ya que no se podría encontrar un bloque a sintetizar que hiciese esta incongruencia. 
 * Podemos ver distintos módulos que se pueden instanciar en lattice en el siguiente enlace:
  [SB lattice](https://github.com/jospicant/FPGA_verilog_WMX/blob/main/00_Documentos/manuales/SBTICETechnologyLibrary201602_INSTANCIAR.pdf)  
 
 ![04](./01_imagenes/Semana6/04.png)  
 
 ## Flanco de subida  
-* Aprovechando la virtud del biestable D para recordar el dato que tenía anteriormente y poder compararlo con el que tiene actualmente, osea, comparando lo que tiene a la salida y a la entrada del biestable D podemos saber si se ha producido un flanco de subida ya que sí antes ( un ciclo de reloj antes) había un 0 y ahora en el momento actual hay un 1, es pq se ha producido un flanco de subida.
+* Aprovechando la virtud del biestable D para recordar el dato que tenía anteriormente y poder compararlo con el que tiene actualmente, osea, comparando lo que tiene a la salida y a la entrada del biestable D, podemos saber si se ha producido un flanco de subida, ya que sí antes ( un ciclo de reloj antes) había un 0 y ahora en el momento actual hay un 1, es pq se ha producido un flanco de subida.
 * Podemos crear un tic de duración el periodo del reloj cuando se de la condición indicada mediante la asignación **assign** y el circuito combinacional adecuado, en este caso si se cumple  in=1 y salida=0  => que equivale a una AND de in y Q negada.  
 
 ![07](./01_imagenes/Semana6/07.png)  
