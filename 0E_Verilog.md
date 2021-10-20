@@ -98,14 +98,14 @@
 
 * Podemos ver la colección **IceInputs** con interesantes módulos  
 ![14a](./01_imagenes/Semana6/14a.png)  
-* Dentro de la colección podemos ver un módulo sincronizador, encargado de recoger una señal que entra de forma asíncrona y se sincroniza ( se engancha al ritmo del reloj del sistema ) con el reloj del sistema. 
-* Esta sincronización no es más que el uso de dos biestables en serie, esto lo podemos realizar mediante código de verilog  o uniendo 2 biestables D de las librerías creadas en FPGAwars o propias.  
+* Dentro de la colección podemos ver un **módulo sincronizador**, encargado de recoger una señal que entra de forma asíncrona y se sincroniza ( se engancha al ritmo del reloj del sistema ) con el reloj del sistema. 
+* Esta sincronización no es más que el uso de **dos biestables en serie**, esto lo podemos realizar mediante código de verilog  o uniendo 2 biestables D de las librerías creadas en FPGAwars o propias.  
  
 ![15](./01_imagenes/Semana6/15.png)  
 ![15a](./01_imagenes/Semana6/15a.png)  
 ![15b](./01_imagenes/Semana6/15b.png)  
 
-* Otro módulo imprescindible en la entrada de datos desde el mundo exterior, será el módulo **antirebotes**, módulo necesario si se emplean entradas de las señales de tipo mecánico, las cuales producirán micropulsos que deben ser filtrados y corregidos por antirebote.  
+* Otro módulo imprescindible en la entrada de datos desde el mundo exterior, será el módulo **antirebotes**, módulo necesario si se emplean entradas de las señales de **tipo mecánico**, las cuales producirán **microimpulsos** que deben ser filtrados y corregidos por antirebote.  
 * Podemos ver el módulo de una de las librerias de  FPGAWars y el esquema de su funcionamiento  en las siguientes figuras
 ![16](./01_imagenes/Semana6/16.png)   
 ![16a](./01_imagenes/Semana6/16a.png)  
