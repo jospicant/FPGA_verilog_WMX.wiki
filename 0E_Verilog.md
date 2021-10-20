@@ -110,9 +110,21 @@
 ![16](./01_imagenes/Semana6/16.png)   
 ![16a](./01_imagenes/Semana6/16a.png)  
 
+* Un sistema **antirebotes** puede ser realizado como en la figura siguiente donde se emplea un **bloque detector de flancos**, donde si se detectan flancos bien de subida o bajada significa que la señal no está estable, mientras se detecten flancos de subida/bajada se resetará un contador en este caso calculado para que a una frecuencia de reloj de 12 Mhz se produzca overflow a los 5.5ms, por lo que, si pasan 5.5ms sin resetearse el contador, consideraremos que la entrada es estable y capturaremos la señal de entrada como válida usando un biestable D.
+* En función del pulsador/interruptor mecánico usado la duración del antirebote puede ser necesaria que sea mayor y se podría cambiar el contador por un contador mayor que nos garantice más tiempo para asegurarnos de la señal estable.
+
 ![17](./01_imagenes/Semana6/17.png)
-![18](./01_imagenes/Semana6/18.png)
+
+* Si **no usásemos un circuito sincronizador + antirebote** como en el esquema que vemos a continuación, si intentásemos contar los pulsos producidos por un pulsador, veríamos que el contador realizaría cuentas incorrectas **(detectaría ráfagas de pulsos)**.
+
+![18](./01_imagenes/Semana6/18.png) 
+
+* Sin embargo si añadimos un módulo que **contiene la sincronización y antirebote** la cuenta se realiza de forma correcta. 
+
 ![19](./01_imagenes/Semana6/19.png)
+
+* El código verilog del **sincronizador y circuito antirebote** lo podemos ver en la siguiente figura. 
+
 ![20](./01_imagenes/Semana6/20.png)
 
 
