@@ -1,3 +1,7 @@
+Vamos a explicar conceptos vistos en la siguiente colección:
+
+[**Colección Curso Semana6**](./A3_Colecciones/Semana6.zip)     
+
 # Biestable D  
 
 * El biestable D es un elemento de memoria, que es capaz de almacenar un dato y si lo vemos temporalmente podemos ver que en la entrada del biestable tenemos el dato en el **momento actual** y en la salida tenemos el dato **en el momento pasado** un ciclo de reloj antes.  
