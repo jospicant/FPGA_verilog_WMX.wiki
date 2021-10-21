@@ -7,4 +7,4 @@ Adjuntamos enlaces para descargar algunas colecciones de IceStudio, si se quiere
 [**Colección Curso Semana4**](./A3_Colecciones/Semana4.zip)     
 [**Colección Curso Semana5**](./A3_Colecciones/Semana5.zip)     
 [**Colección Curso Semana6**](./A3_Colecciones/Semana6.zip)     
-
+[**Colección Curso Semana7**](./A3_Colecciones/Semana7.zip)
